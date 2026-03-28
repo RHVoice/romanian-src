@@ -1,0 +1,502 @@
+define MarkSoft 
+c -> {c1} || _ [e|i|io|iu] ,,
+g -> {g1} || _ [e|i|io|iu] ,,
+[s h] -> {shx} || _ ,,
+[w h] -> u || _ ,,
+h -> 0 || w _ ,,
+[t h] -> t || _ ,,
+[z z] -> ț || _ ,,
+w -> u || _ ;
+
+define DropIInSoftCIOIU [
+io -> o || {c1} _ ,,
+iu -> u || {c1} _
+];
+
+define DropIuIoAfterCH [
+ch iu0 -> ch u0 || _ ,,
+ch iu1 -> ch u1 || _ ,,
+ch iu -> ch u || _ ,,
+ch io0 -> ch o0 || _ ,,
+ch io1 -> ch o1 || _ ,,
+ch io -> ch o || _
+];
+
+define SplitUIA [
+ui0 a0 -> u0 ia0 || _ ,,
+ui0 a1 -> u0 ia1 || _ ,,
+ui1 a0 -> u1 ia0 || _ ,,
+ui1 a1 -> u1 ia1 || _ ,,
+ui a0 -> u0 ia0 || _ ,,
+ui a1 -> u0 ia1 || _ ,,
+ui a -> u ia || _
+];
+
+define SplitUIE [
+ui0 e0 -> u0 ie0 || _ ,,
+ui0 e1 -> u0 ie1 || _ ,,
+ui1 e0 -> u1 ie0 || _ ,,
+ui1 e1 -> u1 ie1 || _ ,,
+ui e0 -> u0 ie0 || _ ,,
+ui e1 -> u0 ie1 || _ ,,
+ui e -> u ie || _
+];
+
+define MergeOAAfterCH [
+ch o0 a0 -> ch oa0 || _ ,,
+ch o0 a1 -> ch oa1 || _ ,,
+ch o1 a0 -> ch oa1 || _ ,,
+ch o1 a1 -> ch oa1 || _ ,,
+ch o0 a -> ch oa0 || _ ,,
+ch o1 a -> ch oa1 || _ ,,
+ch o a0 -> ch oa0 || _ ,,
+ch o a1 -> ch oa1 || _ ,,
+ch o a -> ch oa || _
+];
+
+define MarkWordFinalY 
+y -> {yf} || _ .#. ,,
+Y -> {yf} || _ .#. ;
+
+define MarkSingleY 
+y -> {ys} || .#. _ .#. ,,
+Y -> {ys} || .#. _ .#. ;
+
+define MarkDiphthongs 
+ea -> {ea} || _ ,,
+oa -> {oa} || _ ,,
+ai -> {ai} || _ ,,
+au -> {au} || _ ,,
+ăi -> {ihi} || _ ,,
+ău -> {ihu} || _ ,,
+âi -> {yi} || _ ,,
+âu -> {yu} || _ ,,
+îi -> {yi} || _ ,,
+îu -> {yu} || _ ,,
+ei -> {ei} || _ ,,
+eu -> {eu} || _ ,,
+oi -> {oi} || _ ,,
+ou -> {ou} || _ ,,
+ui -> {ui} || _ ,,
+ia -> {ia} || _ ,,
+ie -> {ie} || _ ,,
+io -> {io} || _ ,,
+iu -> {iu} || _ ,,
+ua -> {ua} || _ ,,
+ue -> {ue} || _ ,,
+uo -> {uo} || _ ;
+
+define TagFinalI ¤;
+define TagFinalY ¥;
+define TagFinalA §;
+define TagFinalEA ¶;
+
+define InitialTranscribe 
+a:a |
+ă:ih |
+â:y |
+î:y |
+{ea}:ea |
+{oa}:oa |
+{ai}:ai |
+{au}:au |
+{ihi}:ihi |
+{ihu}:ihu |
+{yi}:yi |
+{yu}:yu |
+{ei}:ei |
+{eu}:eu |
+{oi}:oi |
+{ou}:ou |
+{ui}:ui |
+{ia}:ia |
+{ie}:ie |
+{io}:io |
+{iu}:iu |
+{ua}:ua |
+{ue}:ue |
+{uo}:uo |
+b:b |
+{c1}:ch |
+c:k |
+{ch}:k |
+d:d |
+e:e |
+f:f |
+{g1}:dzh |
+g:g |
+{gh}:g |
+h:h |
+i:i |
+j:zh |
+k:k |
+l:l |
+m:m |
+n:n |
+o:o |
+p:p |
+q:k |
+r:r |
+s:s |
+{shx}:shx |
+ș:sh |
+ş:sh |
+t:t |
+ț:ts |
+ţ:ts |
+u:u |
+v:v |
+w:u |
+x:[k s] |
+{ys}:[i g r e k] |
+y:i |
+{yf}:i1 |
+z:z |
+%':0 |
+’:0 |
+TagFinalI:TagFinalI |
+TagFinalY:TagFinalY |
+TagFinalA:TagFinalA |
+TagFinalEA:TagFinalEA ;
+
+define Stage1 InitialTranscribe @-> ;
+
+define StressedVowel a1|e1|i1|o1|u1|ih1|y1|ea1|oa1|ai1|au1|ihi1|ihu1|yi1|yu1|ei1|eu1|oi1|ou1|ui1|ia1|ie1|io1|iu1|ua1|ue1|uo1 ;
+
+define DeStressBeforeHyphen [
+a1:a0|
+e1:e0|
+i1:i0|
+o1:o0|
+u1:u0|
+ih1:ih0|
+y1:y0|
+ea1:ea0|
+oa1:oa0|
+ai1:ai0|
+au1:au0|
+ihi1:ihi0|
+ihu1:ihu0|
+yi1:yi0|
+yu1:yu0|
+ei1:ei0|
+eu1:eu0|
+oi1:oi0|
+ou1:ou0|
+ui1:ui0|
+ia1:ia0|
+ie1:ie0|
+io1:io0|
+iu1:iu0|
+ua1:ua0|
+ue1:ue0|
+uo1:uo0
+] @-> || StressedVowel \StressedVowel* _ \StressedVowel* %- ;
+
+define SemSeraSuffixTail [r ih .#. | r ih m .#. | r ih ts i .#. | m .#. | sh i .#. | ts i .#.];
+define SemSeraRtail [.#. | m .#. | ts i .#.];
+define RFamilyTail [m .#. | ts i .#.];
+define SemSeraStressRight [s e r ih .#. | s e r ih m .#. | s e sh i .#. | s e ts i .#. | s e m .#. | r ih ts i .#. | r ih m .#.];
+
+define DeStressSemSeraSuffixR1 e1 @-> e || [a|i|u] s _ SemSeraSuffixTail ;
+define DeStressSemSeraSuffixR2 ih1 @-> ih || [a|i|u] s e r _ SemSeraRtail ;
+define DeStressSemSeraSuffixR3 i1 @-> i || [a|i|u] s e [sh | ts] _ .#. ;
+define DeStressSemSeraSuffixR4 ih1 @-> ih || [a|i|u] r _ RFamilyTail ;
+define DeStressSemSeraSuffixR5 i1 @-> i || [a|i|u] r ih ts _ .#. ;
+define DeStressSemSeraSuffix [DeStressSemSeraSuffixR1 .o. DeStressSemSeraSuffixR2 .o. DeStressSemSeraSuffixR3 .o. DeStressSemSeraSuffixR4 .o. DeStressSemSeraSuffixR5];
+
+define AddSemSeraStressA a @-> a1 || _ SemSeraStressRight ;
+define AddSemSeraStressI i @-> i1 || _ SemSeraStressRight ;
+define AddSemSeraStressU u @-> u1 || _ SemSeraStressRight ;
+define AddSemSeraStress [AddSemSeraStressA .o. AddSemSeraStressI .o. AddSemSeraStressU];
+
+define SemSeraStressPatch [DeStressSemSeraSuffix .o. AddSemSeraStress];
+
+define DeStressAnyMarked [
+a1:a|
+e1:e|
+i1:i|
+o1:o|
+u1:u|
+ih1:ih|
+y1:y|
+ea1:ea|
+oa1:oa|
+ai1:ai|
+au1:au|
+ihi1:ihi|
+ihu1:ihu|
+yi1:yi|
+yu1:yu|
+ei1:ei|
+eu1:eu|
+oi1:oi|
+ou1:ou|
+ui1:ui|
+ia1:ia|
+ie1:ie|
+io1:io|
+iu1:iu|
+ua1:ua|
+ue1:ue|
+uo1:uo
+];
+
+define FinalStressLexClassTag [TagFinalI | TagFinalY | TagFinalA | TagFinalEA];
+define ClearFinalStressLexClass DeStressAnyMarked @-> || FinalStressLexClassTag ?* _ ?* .#. ;
+define AddFinalStressLexClassI i @-> i1 || FinalStressLexClassTag ?* _ .#. ;
+define AddFinalStressLexClassY y @-> y1 || FinalStressLexClassTag ?* _ .#. ;
+define AddFinalStressLexClassA a @-> a1 || FinalStressLexClassTag ?* _ .#. ;
+define AddFinalStressLexClassEA ea @-> ea1 || FinalStressLexClassTag ?* _ .#. ;
+define ForceFinalStressLexClassPatch [
+ClearFinalStressLexClass .o.
+AddFinalStressLexClassI .o.
+AddFinalStressLexClassY .o.
+AddFinalStressLexClassA .o.
+AddFinalStressLexClassEA
+];
+define DropFinalStressLexClassTag FinalStressLexClassTag @-> 0;
+
+define TailFinalOI [oi .#.];
+define ClearFinalOIStress DeStressAnyMarked @-> || .#. ?* _ ?* TailFinalOI ;
+define AddFinalOIStress oi @-> oi1 || _ .#. ;
+define ForceFinalOIPatch [ClearFinalOIStress .o. AddFinalOIStress];
+
+define TailUimFamily [ui m .#. | ui t e .#. | ui ts i .#. | ui ts y .#.];
+define ClearUimFamilyStress DeStressAnyMarked @-> || .#. ?* _ ?* TailUimFamily ;
+define SplitUimFamilyUI ui @-> u i || _ [m .#. | t e .#. | ts i .#. | ts y .#.] ;
+define AddUimFamilyStress i @-> i1 || u _ [m .#. | t e .#. | ts i .#. | ts y .#.] ;
+define ForceFinalUimFamilyPatch [ClearUimFamilyStress .o. SplitUimFamilyUI .o. AddUimFamilyStress];
+
+define TailEstieEstia [e s t ie .#. | e s t ia .#.];
+define ClearEstieEstiaStress DeStressAnyMarked @-> || _ ?* [s t ie .#. | s t ia .#.] ;
+define AddEstieEstiaStress e @-> e1 || _ s t [ie .#. | ia .#.] ;
+define ForceFinalEstieEstiaPatch [ClearEstieEstiaStress .o. AddEstieEstiaStress];
+
+define TailArhiSafe [r h ia .#. | r h i e i .#. | r h ie i .#. | r h i i l e .#. | r h i i l o r .#.];
+define ClearArhiSafeStress DeStressAnyMarked @-> || _ ?* TailArhiSafe ;
+define AddArhiSafeStressIA ia @-> ia1 || a r h _ .#. ;
+define AddArhiSafeStressI i @-> i1 || a r h _ [i e i .#. | ie i .#. | i i l e .#. | i i l o r .#.] ;
+define AddArhiSafeStress [AddArhiSafeStressIA .o. AddArhiSafeStressI];
+define ForceFinalArhiSafePatch [ClearArhiSafeStress .o. AddArhiSafeStress];
+
+define StemGrafLogNomMetr [g r a f | l o g | l o dzh | m e t r | n o m];
+define TailGrafLogNomMetr [ia .#. | ie .#. | ei .#. | i e i .#. | ie i .#. | i i l e .#. | i i l o r .#.];
+define ClearGrafLogNomMetrStressGraf a1 @-> a || g r _ f TailGrafLogNomMetr ;
+define ClearGrafLogNomMetrStressLog o1 @-> o || l _ [g TailGrafLogNomMetr | dzh TailGrafLogNomMetr] ;
+define ClearGrafLogNomMetrStressMetr e1 @-> e || _ t r TailGrafLogNomMetr ;
+define ClearGrafLogNomMetrStressNom o1 @-> o || n _ m TailGrafLogNomMetr ;
+define ClearGrafLogNomMetrStressMetrExplicit [
+e1 @-> e || _ t r ia .#. ,,
+e1 @-> e || _ t r ie .#. ,,
+e1 @-> e || _ t r ei .#. ,,
+e1 @-> e || _ t r i i l e .#. ,,
+e1 @-> e || _ t r i i l o r .#.
+];
+define ClearGrafLogNomMetrStress [
+ClearGrafLogNomMetrStressGraf .o.
+ClearGrafLogNomMetrStressLog .o.
+ClearGrafLogNomMetrStressMetr .o.
+ClearGrafLogNomMetrStressMetrExplicit .o.
+ClearGrafLogNomMetrStressNom
+];
+define AddGrafLogNomMetrStressIA ia @-> ia1 || StemGrafLogNomMetr _ .#. ;
+define AddGrafLogNomMetrStressIE ie @-> ie1 || StemGrafLogNomMetr _ .#. ;
+define AddGrafLogNomMetrStressIEI ie @-> ie1 || StemGrafLogNomMetr _ i .#. ;
+define AddGrafLogNomMetrStressEI ei @-> ei1 || StemGrafLogNomMetr _ .#. ;
+define AddGrafLogNomMetrStressII i @-> i1 || StemGrafLogNomMetr _ [i l e .#. | i l o r .#.] ;
+define AddGrafLogNomMetrStress [
+AddGrafLogNomMetrStressIA .o.
+AddGrafLogNomMetrStressIE .o.
+AddGrafLogNomMetrStressIEI .o.
+AddGrafLogNomMetrStressEI .o.
+AddGrafLogNomMetrStressII
+];
+define ForceFinalGrafLogNomMetrPatch [ClearGrafLogNomMetrStress .o. AddGrafLogNomMetrStress];
+
+define TailScriereFamily [
+s k r ie r e .#. |
+s k r ie r ea .#. |
+s k r ie r i i .#. |
+s k r i e r e .#. |
+s k r i e r ea .#. |
+s k r i e r i i .#.
+];
+define ClearScriereFamilyStress DeStressAnyMarked @-> || .#. ?* _ ?* TailScriereFamily ;
+define AddScriereFamilyStressIE ie @-> ie1 || s k r _ [r e .#. | r ea .#. | r i i .#.] ;
+define AddScriereFamilyStressE e @-> e1 || s k r i _ [r e .#. | r ea .#. | r i i .#.] ;
+define ForceFinalScrierePatch [ClearScriereFamilyStress .o. AddScriereFamilyStressIE .o. AddScriereFamilyStressE];
+
+define TailAgiulFamily [dzh iu l .#. | dzh iu l e .#. | dzh iu l ui .#. | g iu l .#. | g iu l e .#. | g iu l ui .#.];
+define ClearAgiulFamilyStress DeStressAnyMarked @-> || _ ?* TailAgiulFamily ;
+define SplitAgiulIUDzh iu @-> i u || [a|a0|a1] dzh _ [l .#. | l e .#. | l ui .#.] ;
+define SplitAgiulIUG iu @-> i u || [a|a0|a1] g _ [l .#. | l e .#. | l ui .#.] ;
+define SplitAgiulIU [SplitAgiulIUDzh .o. SplitAgiulIUG];
+define AddAgiulFamilyStressDzh i @-> i1 || [a|a0|a1] dzh _ [u l .#. | u l e .#. | u l ui .#.] ;
+define AddAgiulFamilyStressG i @-> i1 || [a|a0|a1] g _ [u l .#. | u l e .#. | u l ui .#.] ;
+define AddAgiulFamilyStress [AddAgiulFamilyStressDzh .o. AddAgiulFamilyStressG];
+define ForceFinalAgiulPatch [ClearAgiulFamilyStress .o. SplitAgiulIU .o. AddAgiulFamilyStress];
+
+define TailDesiFinal [d e sh i .#. | d e s i .#.];
+define ClearDesiFinalStress DeStressAnyMarked @-> || .#. ?* _ ?* TailDesiFinal ;
+define AddDesiFinalStress i @-> i1 || .#. d e [sh | s] _ .#. ;
+define ForceDesiFinalPatch [ClearDesiFinalStress .o. AddDesiFinalStress];
+
+define ClearFinalYStress DeStressAnyMarked @-> || .#. ?* _ ?* y .#. ;
+define AddFinalYStress y @-> y1 || _ .#. ;
+define ForceFinalYPatch [ClearFinalYStress .o. AddFinalYStress];
+
+define NormalizeFinalStressedI ih1 @-> i1 || _ .#. ;
+
+define ClearIAApproxStressATIILOR a1 @-> a || _ ts i i l o r .#. ;
+define ClearIAApproxStressIUNII1 iu1 @-> iu || _ n i i .#. ;
+define ClearIAApproxStressIUNII2 u1 @-> u || j _ n i i .#. ;
+define ClearIAApproxStressITATII ih1 @-> ih || [i t | t] _ ts i i .#. ;
+define ClearIAApproxStressEU eu1 @-> eu || _ [.#. | l .#. | l ui .#.] ;
+define ClearIAApproxStressIZARII ih1 @-> ih || i z _ r i i .#. ;
+define ClearIAApproxStressITURA u1 @-> u || i t _ r ih .#. ;
+define ClearIAApproxStressIAJ1 a1 @-> a || _ [p ia .#. | f ia .#. | t r ia .#. | m ia .#.] ;
+define ClearIAApproxStressIAJ2 o1 @-> o || _ [g ia .#. | dzh ia .#.] ;
+define ClearIAApproxStress [
+ClearIAApproxStressATIILOR .o.
+ClearIAApproxStressIUNII1 .o.
+ClearIAApproxStressIUNII2 .o.
+ClearIAApproxStressITATII .o.
+ClearIAApproxStressEU .o.
+ClearIAApproxStressIZARII .o.
+ClearIAApproxStressITURA .o.
+ClearIAApproxStressIAJ1 .o.
+ClearIAApproxStressIAJ2
+];
+define AddIAApproxStressATIILOR a @-> a1 || _ ts i i l o r .#. ;
+define AddIAApproxStressIUNII1 iu @-> iu1 || _ n i i .#. ;
+define AddIAApproxStressIUNII2 u @-> u1 || j _ n i i .#. ;
+define AddIAApproxStressITATII ih @-> ih1 || [i t | t] _ ts i i .#. ;
+define AddIAApproxStressEU eu @-> eu1 || _ [.#. | l .#. | l ui .#.] ;
+define AddIAApproxStressIZARII ih @-> ih1 || i z _ r i i .#. ;
+define AddIAApproxStressITURA u @-> u1 || i t _ r ih .#. ;
+define AddIAApproxStressIAJ ia @-> ia1 || [t e r a p | g r a f | m | t r | o g | o dzh] _ .#. ;
+define AddIAApproxStress [
+AddIAApproxStressATIILOR .o.
+AddIAApproxStressIUNII1 .o.
+AddIAApproxStressIUNII2 .o.
+AddIAApproxStressITATII .o.
+AddIAApproxStressEU .o.
+AddIAApproxStressIZARII .o.
+AddIAApproxStressITURA .o.
+AddIAApproxStressIAJ
+];
+define ForceIAApproxPatch [ClearIAApproxStress .o. AddIAApproxStress];
+
+define SuffixYamlPatchCore [
+ForceIAApproxPatch .o.
+ForceFinalUimFamilyPatch .o.
+ForceFinalEstieEstiaPatch .o.
+ForceFinalArhiSafePatch .o.
+ForceFinalGrafLogNomMetrPatch .o.
+ForceFinalScrierePatch .o.
+ForceFinalAgiulPatch .o.
+ForceDesiFinalPatch .o.
+ForceFinalOIPatch
+];
+define SuffixYamlPatch SuffixYamlPatchCore;
+
+define WordExceptionPatch [
+ok -> okei || .#. _ .#. ,,
+Ok -> okei || .#. _ .#. ,,
+OK -> okei || .#. _ .#. ,,
+web -> u%-eb || .#. _ .#. ,,
+Web -> U%-eb || .#. _ .#. ,,
+ești -> iești || .#. _ .#. ,,
+Ești -> Iești || .#. _ .#. ,,
+EȘTI -> IEȘTI || .#. _ .#. ,,
+EŞTI -> IEŞTI || .#. _ .#. ,,
+eram -> ieram || .#. _ .#. ,,
+erați -> ierați || .#. _ .#. ,,
+erau -> ierau || .#. _ .#. ,,
+erai -> ierai || .#. _ .#. ,,
+era -> iera || .#. _ .#. ,,
+este -> ieste || .#. _ .#. ,,
+ele -> iele || .#. _ .#. ,,
+eu -> ieu || .#. _ .#. ,,
+ei -> iei || .#. _ .#. ,,
+ea -> ia || .#. _ .#. ,,
+el -> iel || .#. _ .#. ,,
+oricine -> orcine || .#. _ .#. ,,
+Oricine -> Orcine || .#. _ .#. ,,
+oricui -> orcui || .#. _ .#. ,,
+Oricui -> Orcui || .#. _ .#. ,,
+oricând -> orcând || .#. _ .#. ,,
+Oricând -> Orcând || .#. _ .#. ,,
+oricare -> orcare || .#. _ .#. ,,
+Oricare -> Orcare || .#. _ .#. ,,
+oricăreia -> orcăreia || .#. _ .#. ,,
+Oricăreia -> Orcăreia || .#. _ .#. ,,
+oricăria -> orcăria || .#. _ .#. ,,
+Oricăria -> Orcăria || .#. _ .#. ,,
+orice -> orce || .#. _ .#. ,,
+Orice -> Orce || .#. _ .#. ,,
+oricum -> orcum || .#. _ .#. ,,
+Oricum -> Orcum || .#. _ .#.
+];
+
+define WordExceptionFinalPatch [
+r eu1 sh i0 -> [r e0 u0 sh i1] || .#. _ .#. ,,
+r eu0 sh i0 -> [r e0 u0 sh i1] || .#. _ .#. ,,
+r eu sh i0 -> [r e0 u0 sh i1] || .#. _ .#. ,,
+R eu1 sh i0 -> [r e0 u0 sh i1] || .#. _ .#. ,,
+R eu0 sh i0 -> [r e0 u0 sh i1] || .#. _ .#. ,,
+ai0 u1 r ea0 -> [a0 iu0 r ea1] || .#. _ .#. ,,
+ai1 u0 r ea0 -> [a0 iu0 r ea1] || .#. _ .#. ,,
+e1 r au0 -> [ie1 r au0] || .#. _ .#. ,,
+e1 r au -> [ie1 r au0] || .#. _ .#. ,,
+e0 r au0 -> [ie1 r au0] || .#. _ .#. ,,
+e1 r ai0 -> [ie1 r a0 i0] || .#. _ .#. ,,
+e1 r ai -> [ie1 r a0 i0] || .#. _ .#. ,,
+e0 r ai0 -> [ie1 r a0 i0] || .#. _ .#. ,,
+e1 r a0 ts i0 -> [ie1 r a0 ts i0] || .#. _ .#. ,,
+e1 r a0 m -> [ie1 r a0 m] || .#. _ .#. ,,
+e1 r a0 -> [ie0 r a1] || .#. _ .#. ,,
+e1 s t e0 -> [ie1 s t e0] || .#. _ .#. ,,
+e1 l e0 -> [ie1 l e0] || .#. _ .#. ,,
+eu1 -> [ie1 u0] || .#. _ .#. ,,
+eu0 -> [ie1 u0] || .#. _ .#. ,,
+eu -> [ie1 u0] || .#. _ .#. ,,
+ei1 -> [ie1 i0] || .#. _ .#. ,,
+ei0 -> [ie1 i0] || .#. _ .#. ,,
+ei -> [ie1 i0] || .#. _ .#. ,,
+ea1 -> ia1 || .#. _ .#. ,,
+ea0 -> ia1 || .#. _ .#. ,,
+ea -> ia1 || .#. _ .#. ,,
+e1 l -> [ie1 l] || .#. _ .#. ,,
+e0 l -> [ie1 l] || .#. _ .#.
+];
+
+source stress.foma
+source unicodechars.foma
+
+define G2pCore [
+UnicodeToNativeTranslit .o.
+WordExceptionPatch .o.
+MarkSingleY .o.
+MarkWordFinalY .o.
+MarkSoft .o.
+DropIInSoftCIOIU .o.
+MarkDiphthongs .o.
+Stage1 .o.
+procStressG2p .o.
+DropIuIoAfterCH .o.
+SplitUIA .o.
+SplitUIE .o.
+MergeOAAfterCH .o.
+DeStressBeforeHyphen .o.
+SemSeraStressPatch .o.
+SuffixYamlPatch .o.
+ForceFinalYPatch .o.
+NormalizeFinalStressedI .o.
+[[%-] -> 0] .o.
+procStress2 .o.
+WordExceptionFinalPatch .o.
+ForceFinalShortIPatch];
+
+regex G2pCore;

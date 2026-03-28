@@ -1,0 +1,603 @@
+# Auto-generated foreign exception fallback overrides
+define ForeignLexOverridePatch1 [g o0 o1 g l e0] -> [g u1 g ih0 l] || _ ; # google with0
+define ForeignLexOverridePatch2 [g o o1 g l e] -> [g u1 g ih l] || _ ; # google no0
+define ForeignLexOverridePatch3 [g o0 o1 g l eu1 l] -> [g u1 g ih0 l u0 l] || _ ; # googleul with0
+define ForeignLexOverridePatch4 [g o o1 g l eu1 l] -> [g u1 g ih l u l] || _ ; # googleul no0
+define ForeignLexOverridePatch5 [g o0 o0 g l eu1 l ui0] -> [g u1 g ih0 l u0 l ui0] || _ ; # googleului with0
+define ForeignLexOverridePatch6 [g o o g l eu1 l ui] -> [g u1 g ih l u l ui] || _ ; # googleului no0
+define ForeignLexOverridePatch7 [g o0 o0 g l eu0 r i1 l e0] -> [g u1 g ih0 l u0 r i0 l e0] || _ ; # googleurile with0
+define ForeignLexOverridePatch8 [g o o g l eu r i1 l e] -> [g u1 g ih l u r i l e] || _ ; # googleurile no0
+define ForeignLexOverridePatch9 [g o0 o0 g l eu0 r i1 l o0 r] -> [g u1 g ih0 l u0 r i0 l o0 r] || _ ; # googleurilor with0
+define ForeignLexOverridePatch10 [g o o g l eu r i1 l o r] -> [g u1 g ih l u r i l o r] || _ ; # googleurilor no0
+define ForeignLexOverridePatch11 [g o0 o1 g l e0 u0 l] -> [g u1 g ih0 l u0 l] || _ ; # google-ul with0
+define ForeignLexOverridePatch12 [g o o1 g l e u l] -> [g u1 g ih l u l] || _ ; # google-ul no0
+define ForeignLexOverridePatch13 [g o0 o1 g l e0 u1 l ui0] -> [g u1 g ih0 l u0 l ui0] || _ ; # google-ului with0
+define ForeignLexOverridePatch14 [g o o1 g l e u1 l ui] -> [g u1 g ih l u l ui] || _ ; # google-ului no0
+define ForeignLexOverridePatch15 [g o0 o1 g l e0 u0 r i1 l e0] -> [g u1 g ih0 l u0 r i0 l e0] || _ ; # google-urile with0
+define ForeignLexOverridePatch16 [g o o1 g l e u r i1 l e] -> [g u1 g ih l u r i l e] || _ ; # google-urile no0
+define ForeignLexOverridePatch17 [g o0 o1 g l e0 u0 r i1 l o0 r] -> [g u1 g ih0 l u0 r i0 l o0 r] || _ ; # google-urilor with0
+define ForeignLexOverridePatch18 [g o o1 g l e u r i1 l o r] -> [g u1 g ih l u r i l o r] || _ ; # google-urilor no0
+define ForeignLexOverridePatch19 [G o0 o1 g l e0] -> [g u1 g ih0 l] || _ ; # Google with0
+define ForeignLexOverridePatch20 [G o o1 g l e] -> [g u1 g ih l] || _ ; # Google no0
+define ForeignLexOverridePatch21 [G o0 o1 g l eu1 l] -> [g u1 g ih0 l u0 l] || _ ; # Googleul with0
+define ForeignLexOverridePatch22 [G o o1 g l eu1 l] -> [g u1 g ih l u l] || _ ; # Googleul no0
+define ForeignLexOverridePatch23 [G o0 o0 g l eu1 l ui0] -> [g u1 g ih0 l u0 l ui0] || _ ; # Googleului with0
+define ForeignLexOverridePatch24 [G o o g l eu1 l ui] -> [g u1 g ih l u l ui] || _ ; # Googleului no0
+define ForeignLexOverridePatch25 [G o0 o0 g l eu0 r i1 l e0] -> [g u1 g ih0 l u0 r i0 l e0] || _ ; # Googleurile with0
+define ForeignLexOverridePatch26 [G o o g l eu r i1 l e] -> [g u1 g ih l u r i l e] || _ ; # Googleurile no0
+define ForeignLexOverridePatch27 [G o0 o0 g l eu0 r i1 l o0 r] -> [g u1 g ih0 l u0 r i0 l o0 r] || _ ; # Googleurilor with0
+define ForeignLexOverridePatch28 [G o o g l eu r i1 l o r] -> [g u1 g ih l u r i l o r] || _ ; # Googleurilor no0
+define ForeignLexOverridePatch29 [G o0 o1 g l e0 u0 l] -> [g u1 g ih0 l u0 l] || _ ; # Google-ul with0
+define ForeignLexOverridePatch30 [G o o1 g l e u l] -> [g u1 g ih l u l] || _ ; # Google-ul no0
+define ForeignLexOverridePatch31 [G o0 o1 g l e0 u1 l ui0] -> [g u1 g ih0 l u0 l ui0] || _ ; # Google-ului with0
+define ForeignLexOverridePatch32 [G o o1 g l e u1 l ui] -> [g u1 g ih l u l ui] || _ ; # Google-ului no0
+define ForeignLexOverridePatch33 [G o0 o1 g l e0 u0 r i1 l e0] -> [g u1 g ih0 l u0 r i0 l e0] || _ ; # Google-urile with0
+define ForeignLexOverridePatch34 [G o o1 g l e u r i1 l e] -> [g u1 g ih l u r i l e] || _ ; # Google-urile no0
+define ForeignLexOverridePatch35 [G o0 o1 g l e0 u0 r i1 l o0 r] -> [g u1 g ih0 l u0 r i0 l o0 r] || _ ; # Google-urilor with0
+define ForeignLexOverridePatch36 [G o o1 g l e u r i1 l o r] -> [g u1 g ih l u r i l o r] || _ ; # Google-urilor no0
+define ForeignLexOverridePatch37 [g m ai1 l] -> [dzh i0 m ei1 l] || _ ; # gmail with0
+define ForeignLexOverridePatch38 [g m ai1 l] -> [dzh i m ei1 l] || _ ; # gmail no0
+define ForeignLexOverridePatch39 [g m ai1 l u0 l] -> [dzh i0 m ei1 l u0 l] || _ ; # gmailul with0
+define ForeignLexOverridePatch40 [g m ai1 l u l] -> [dzh i m ei1 l u l] || _ ; # gmailul no0
+define ForeignLexOverridePatch41 [g m ai0 l u1 l ui0] -> [dzh i0 m ei1 l u0 l ui0] || _ ; # gmailului with0
+define ForeignLexOverridePatch42 [g m ai l u1 l ui] -> [dzh i m ei1 l u l ui] || _ ; # gmailului no0
+define ForeignLexOverridePatch43 [g m ai0 l u0 r i1 l e0] -> [dzh i0 m ei1 l u0 r i0 l e0] || _ ; # gmailurile with0
+define ForeignLexOverridePatch44 [g m ai l u r i1 l e] -> [dzh i m ei1 l u r i l e] || _ ; # gmailurile no0
+define ForeignLexOverridePatch45 [g m ai0 l u0 r i1 l o0 r] -> [dzh i0 m ei1 l u0 r i0 l o0 r] || _ ; # gmailurilor with0
+define ForeignLexOverridePatch46 [g m ai l u r i1 l o r] -> [dzh i m ei1 l u r i l o r] || _ ; # gmailurilor no0
+define ForeignLexOverridePatch47 [G m ai1 l] -> [dzh i0 m ei1 l] || _ ; # Gmail with0
+define ForeignLexOverridePatch48 [G m ai1 l] -> [dzh i m ei1 l] || _ ; # Gmail no0
+define ForeignLexOverridePatch49 [G m ai1 l u0 l] -> [dzh i0 m ei1 l u0 l] || _ ; # Gmailul with0
+define ForeignLexOverridePatch50 [G m ai1 l u l] -> [dzh i m ei1 l u l] || _ ; # Gmailul no0
+define ForeignLexOverridePatch51 [G m ai0 l u1 l ui0] -> [dzh i0 m ei1 l u0 l ui0] || _ ; # Gmailului with0
+define ForeignLexOverridePatch52 [G m ai l u1 l ui] -> [dzh i m ei1 l u l ui] || _ ; # Gmailului no0
+define ForeignLexOverridePatch53 [G m ai0 l u0 r i1 l e0] -> [dzh i0 m ei1 l u0 r i0 l e0] || _ ; # Gmailurile with0
+define ForeignLexOverridePatch54 [G m ai l u r i1 l e] -> [dzh i m ei1 l u r i l e] || _ ; # Gmailurile no0
+define ForeignLexOverridePatch55 [G m ai0 l u0 r i1 l o0 r] -> [dzh i0 m ei1 l u0 r i0 l o0 r] || _ ; # Gmailurilor with0
+define ForeignLexOverridePatch56 [G m ai l u r i1 l o r] -> [dzh i m ei1 l u r i l o r] || _ ; # Gmailurilor no0
+define ForeignLexOverridePatch57 [d r i1 v e0] -> [d r ai1 v] || _ ; # drive with0
+define ForeignLexOverridePatch58 [d r i1 v e] -> [d r ai1 v] || _ ; # drive no0
+define ForeignLexOverridePatch59 [d r i1 v eu1 l] -> [d r ai1 v u0 l] || _ ; # driveul with0
+define ForeignLexOverridePatch60 [d r i1 v eu1 l] -> [d r ai1 v u l] || _ ; # driveul no0
+define ForeignLexOverridePatch61 [d r i0 v eu1 l ui0] -> [d r ai1 v u0 l ui0] || _ ; # driveului with0
+define ForeignLexOverridePatch62 [d r i v eu1 l ui] -> [d r ai1 v u l ui] || _ ; # driveului no0
+define ForeignLexOverridePatch63 [d r i0 v eu0 r i1 l e0] -> [d r ai1 v u0 r i0 l e0] || _ ; # driveurile with0
+define ForeignLexOverridePatch64 [d r i v eu r i1 l e] -> [d r ai1 v u r i l e] || _ ; # driveurile no0
+define ForeignLexOverridePatch65 [d r i0 v eu0 r i1 l o0 r] -> [d r ai1 v u0 r i0 l o0 r] || _ ; # driveurilor with0
+define ForeignLexOverridePatch66 [d r i v eu r i1 l o r] -> [d r ai1 v u r i l o r] || _ ; # driveurilor no0
+define ForeignLexOverridePatch67 [d r i1 v e0 u0 l] -> [d r ai1 v u0 l] || _ ; # drive-ul with0
+define ForeignLexOverridePatch68 [d r i1 v e u l] -> [d r ai1 v u l] || _ ; # drive-ul no0
+define ForeignLexOverridePatch69 [d r i1 v e0 u1 l ui0] -> [d r ai1 v u0 l ui0] || _ ; # drive-ului with0
+define ForeignLexOverridePatch70 [d r i1 v e u1 l ui] -> [d r ai1 v u l ui] || _ ; # drive-ului no0
+define ForeignLexOverridePatch71 [d r i1 v e0 u0 r i1 l e0] -> [d r ai1 v u0 r i0 l e0] || _ ; # drive-urile with0
+define ForeignLexOverridePatch72 [d r i1 v e u r i1 l e] -> [d r ai1 v u r i l e] || _ ; # drive-urile no0
+define ForeignLexOverridePatch73 [d r i1 v e0 u0 r i1 l o0 r] -> [d r ai1 v u0 r i0 l o0 r] || _ ; # drive-urilor with0
+define ForeignLexOverridePatch74 [d r i1 v e u r i1 l o r] -> [d r ai1 v u r i l o r] || _ ; # drive-urilor no0
+define ForeignLexOverridePatch75 [D r i1 v e0] -> [d r ai1 v] || _ ; # Drive with0
+define ForeignLexOverridePatch76 [D r i1 v e] -> [d r ai1 v] || _ ; # Drive no0
+define ForeignLexOverridePatch77 [D r i1 v eu1 l] -> [d r ai1 v u0 l] || _ ; # Driveul with0
+define ForeignLexOverridePatch78 [D r i1 v eu1 l] -> [d r ai1 v u l] || _ ; # Driveul no0
+define ForeignLexOverridePatch79 [D r i0 v eu1 l ui0] -> [d r ai1 v u0 l ui0] || _ ; # Driveului with0
+define ForeignLexOverridePatch80 [D r i v eu1 l ui] -> [d r ai1 v u l ui] || _ ; # Driveului no0
+define ForeignLexOverridePatch81 [D r i0 v eu0 r i1 l e0] -> [d r ai1 v u0 r i0 l e0] || _ ; # Driveurile with0
+define ForeignLexOverridePatch82 [D r i v eu r i1 l e] -> [d r ai1 v u r i l e] || _ ; # Driveurile no0
+define ForeignLexOverridePatch83 [D r i0 v eu0 r i1 l o0 r] -> [d r ai1 v u0 r i0 l o0 r] || _ ; # Driveurilor with0
+define ForeignLexOverridePatch84 [D r i v eu r i1 l o r] -> [d r ai1 v u r i l o r] || _ ; # Driveurilor no0
+define ForeignLexOverridePatch85 [D r i1 v e0 u0 l] -> [d r ai1 v u0 l] || _ ; # Drive-ul with0
+define ForeignLexOverridePatch86 [D r i1 v e u l] -> [d r ai1 v u l] || _ ; # Drive-ul no0
+define ForeignLexOverridePatch87 [D r i1 v e0 u1 l ui0] -> [d r ai1 v u0 l ui0] || _ ; # Drive-ului with0
+define ForeignLexOverridePatch88 [D r i1 v e u1 l ui] -> [d r ai1 v u l ui] || _ ; # Drive-ului no0
+define ForeignLexOverridePatch89 [D r i1 v e0 u0 r i1 l e0] -> [d r ai1 v u0 r i0 l e0] || _ ; # Drive-urile with0
+define ForeignLexOverridePatch90 [D r i1 v e u r i1 l e] -> [d r ai1 v u r i l e] || _ ; # Drive-urile no0
+define ForeignLexOverridePatch91 [D r i1 v e0 u0 r i1 l o0 r] -> [d r ai1 v u0 r i0 l o0 r] || _ ; # Drive-urilor with0
+define ForeignLexOverridePatch92 [D r i1 v e u r i1 l o r] -> [d r ai1 v u r i l o r] || _ ; # Drive-urilor no0
+define ForeignLexOverridePatch93 [f i0 r e1 f o0 k s] -> [f ai1 ih r f o0 k s] || _ ; # firefox with0
+define ForeignLexOverridePatch94 [f i r e1 f o k s] -> [f ai1 ih r f o k s] || _ ; # firefox no0
+define ForeignLexOverridePatch95 [f i0 r e0 f o1 k s u0 l] -> [f ai1 ih r f o0 k s u0 l] || _ ; # firefoxul with0
+define ForeignLexOverridePatch96 [f i r e f o1 k s u l] -> [f ai1 ih r f o k s u l] || _ ; # firefoxul no0
+define ForeignLexOverridePatch97 [f i0 r e0 f o0 k s u1 l ui0] -> [f ai1 ih r f o0 k s u0 l ui0] || _ ; # firefoxului with0
+define ForeignLexOverridePatch98 [f i r e f o k s u1 l ui] -> [f ai1 ih r f o k s u l ui] || _ ; # firefoxului no0
+define ForeignLexOverridePatch99 [f i0 r e0 f o0 k s u0 r i1 l e0] -> [f ai1 ih r f o0 k s u0 r i0 l e0] || _ ; # firefoxurile with0
+define ForeignLexOverridePatch100 [f i r e f o k s u r i1 l e] -> [f ai1 ih r f o k s u r i l e] || _ ; # firefoxurile no0
+define ForeignLexOverridePatch101 [f i0 r e0 f o0 k s u0 r i1 l o0 r] -> [f ai1 ih r f o0 k s u0 r i0 l o0 r] || _ ; # firefoxurilor with0
+define ForeignLexOverridePatch102 [f i r e f o k s u r i1 l o r] -> [f ai1 ih r f o k s u r i l o r] || _ ; # firefoxurilor no0
+define ForeignLexOverridePatch103 [f i0 r e1 f o0 k s u0 l] -> [f ai1 ih r f o0 k s u0 l] || _ ; # firefox-ul with0
+define ForeignLexOverridePatch104 [f i r e1 f o k s u l] -> [f ai1 ih r f o k s u l] || _ ; # firefox-ul no0
+define ForeignLexOverridePatch105 [f i0 r e1 f o0 k s u1 l ui0] -> [f ai1 ih r f o0 k s u0 l ui0] || _ ; # firefox-ului with0
+define ForeignLexOverridePatch106 [f i r e1 f o k s u1 l ui] -> [f ai1 ih r f o k s u l ui] || _ ; # firefox-ului no0
+define ForeignLexOverridePatch107 [f i0 r e1 f o0 k s u0 r i1 l e0] -> [f ai1 ih r f o0 k s u0 r i0 l e0] || _ ; # firefox-urile with0
+define ForeignLexOverridePatch108 [f i r e1 f o k s u r i1 l e] -> [f ai1 ih r f o k s u r i l e] || _ ; # firefox-urile no0
+define ForeignLexOverridePatch109 [f i0 r e1 f o0 k s u0 r i1 l o0 r] -> [f ai1 ih r f o0 k s u0 r i0 l o0 r] || _ ; # firefox-urilor with0
+define ForeignLexOverridePatch110 [f i r e1 f o k s u r i1 l o r] -> [f ai1 ih r f o k s u r i l o r] || _ ; # firefox-urilor no0
+define ForeignLexOverridePatch111 [F i0 r e1 f o0 k s] -> [f ai1 ih r f o0 k s] || _ ; # Firefox with0
+define ForeignLexOverridePatch112 [F i r e1 f o k s] -> [f ai1 ih r f o k s] || _ ; # Firefox no0
+define ForeignLexOverridePatch113 [F i0 r e0 f o1 k s u0 l] -> [f ai1 ih r f o0 k s u0 l] || _ ; # Firefoxul with0
+define ForeignLexOverridePatch114 [F i r e f o1 k s u l] -> [f ai1 ih r f o k s u l] || _ ; # Firefoxul no0
+define ForeignLexOverridePatch115 [F i0 r e0 f o0 k s u1 l ui0] -> [f ai1 ih r f o0 k s u0 l ui0] || _ ; # Firefoxului with0
+define ForeignLexOverridePatch116 [F i r e f o k s u1 l ui] -> [f ai1 ih r f o k s u l ui] || _ ; # Firefoxului no0
+define ForeignLexOverridePatch117 [F i0 r e0 f o0 k s u0 r i1 l e0] -> [f ai1 ih r f o0 k s u0 r i0 l e0] || _ ; # Firefoxurile with0
+define ForeignLexOverridePatch118 [F i r e f o k s u r i1 l e] -> [f ai1 ih r f o k s u r i l e] || _ ; # Firefoxurile no0
+define ForeignLexOverridePatch119 [F i0 r e0 f o0 k s u0 r i1 l o0 r] -> [f ai1 ih r f o0 k s u0 r i0 l o0 r] || _ ; # Firefoxurilor with0
+define ForeignLexOverridePatch120 [F i r e f o k s u r i1 l o r] -> [f ai1 ih r f o k s u r i l o r] || _ ; # Firefoxurilor no0
+define ForeignLexOverridePatch121 [F i0 r e1 f o0 k s u0 l] -> [f ai1 ih r f o0 k s u0 l] || _ ; # Firefox-ul with0
+define ForeignLexOverridePatch122 [F i r e1 f o k s u l] -> [f ai1 ih r f o k s u l] || _ ; # Firefox-ul no0
+define ForeignLexOverridePatch123 [F i0 r e1 f o0 k s u1 l ui0] -> [f ai1 ih r f o0 k s u0 l ui0] || _ ; # Firefox-ului with0
+define ForeignLexOverridePatch124 [F i r e1 f o k s u1 l ui] -> [f ai1 ih r f o k s u l ui] || _ ; # Firefox-ului no0
+define ForeignLexOverridePatch125 [F i0 r e1 f o0 k s u0 r i1 l e0] -> [f ai1 ih r f o0 k s u0 r i0 l e0] || _ ; # Firefox-urile with0
+define ForeignLexOverridePatch126 [F i r e1 f o k s u r i1 l e] -> [f ai1 ih r f o k s u r i l e] || _ ; # Firefox-urile no0
+define ForeignLexOverridePatch127 [F i0 r e1 f o0 k s u0 r i1 l o0 r] -> [f ai1 ih r f o0 k s u0 r i0 l o0 r] || _ ; # Firefox-urilor with0
+define ForeignLexOverridePatch128 [F i r e1 f o k s u r i1 l o r] -> [f ai1 ih r f o k s u r i l o r] || _ ; # Firefox-urilor no0
+define ForeignLexOverridePatch129 [b r u1 k s e l l e0 s] -> [b r u0 k s e1 l] || _ ; # bruxelles with0
+define ForeignLexOverridePatch130 [b r u1 k s e l l e s] -> [b r u k s e1 l] || _ ; # bruxelles no0
+define ForeignLexOverridePatch131 [b r u0 k s e l l e1 s u0 l] -> [b r u0 k s e1 l u0 l] || _ ; # bruxellesul with0
+define ForeignLexOverridePatch132 [b r u k s e l l e1 s u l] -> [b r u k s e1 l u l] || _ ; # bruxellesul no0
+define ForeignLexOverridePatch133 [b r u0 k s e l l e0 s u1 l ui0] -> [b r u0 k s e1 l u0 l ui0] || _ ; # bruxellesului with0
+define ForeignLexOverridePatch134 [b r u k s e l l e s u1 l ui] -> [b r u k s e1 l u l ui] || _ ; # bruxellesului no0
+define ForeignLexOverridePatch135 [b r u0 k s e l l e0 s u0 r i1 l e0] -> [b r u0 k s e1 l u0 r i0 l e0] || _ ; # bruxellesurile with0
+define ForeignLexOverridePatch136 [b r u k s e l l e s u r i1 l e] -> [b r u k s e1 l u r i l e] || _ ; # bruxellesurile no0
+define ForeignLexOverridePatch137 [b r u0 k s e l l e0 s u0 r i1 l o0 r] -> [b r u0 k s e1 l u0 r i0 l o0 r] || _ ; # bruxellesurilor with0
+define ForeignLexOverridePatch138 [b r u k s e l l e s u r i1 l o r] -> [b r u k s e1 l u r i l o r] || _ ; # bruxellesurilor no0
+define ForeignLexOverridePatch139 [b r u1 k s e l l e0 s u0 l] -> [b r u0 k s e1 l u0 l] || _ ; # bruxelles-ul with0
+define ForeignLexOverridePatch140 [b r u1 k s e l l e s u l] -> [b r u k s e1 l u l] || _ ; # bruxelles-ul no0
+define ForeignLexOverridePatch141 [b r u1 k s e l l e0 s u1 l ui0] -> [b r u0 k s e1 l u0 l ui0] || _ ; # bruxelles-ului with0
+define ForeignLexOverridePatch142 [b r u1 k s e l l e s u1 l ui] -> [b r u k s e1 l u l ui] || _ ; # bruxelles-ului no0
+define ForeignLexOverridePatch143 [b r u1 k s e l l e0 s u0 r i1 l e0] -> [b r u0 k s e1 l u0 r i0 l e0] || _ ; # bruxelles-urile with0
+define ForeignLexOverridePatch144 [b r u1 k s e l l e s u r i1 l e] -> [b r u k s e1 l u r i l e] || _ ; # bruxelles-urile no0
+define ForeignLexOverridePatch145 [b r u1 k s e l l e0 s u0 r i1 l o0 r] -> [b r u0 k s e1 l u0 r i0 l o0 r] || _ ; # bruxelles-urilor with0
+define ForeignLexOverridePatch146 [b r u1 k s e l l e s u r i1 l o r] -> [b r u k s e1 l u r i l o r] || _ ; # bruxelles-urilor no0
+define ForeignLexOverridePatch147 [B r u1 k s e l l e0 s] -> [b r u0 k s e1 l] || _ ; # Bruxelles with0
+define ForeignLexOverridePatch148 [B r u1 k s e l l e s] -> [b r u k s e1 l] || _ ; # Bruxelles no0
+define ForeignLexOverridePatch149 [B r u0 k s e l l e1 s u0 l] -> [b r u0 k s e1 l u0 l] || _ ; # Bruxellesul with0
+define ForeignLexOverridePatch150 [B r u k s e l l e1 s u l] -> [b r u k s e1 l u l] || _ ; # Bruxellesul no0
+define ForeignLexOverridePatch151 [B r u0 k s e l l e0 s u1 l ui0] -> [b r u0 k s e1 l u0 l ui0] || _ ; # Bruxellesului with0
+define ForeignLexOverridePatch152 [B r u k s e l l e s u1 l ui] -> [b r u k s e1 l u l ui] || _ ; # Bruxellesului no0
+define ForeignLexOverridePatch153 [B r u0 k s e l l e0 s u0 r i1 l e0] -> [b r u0 k s e1 l u0 r i0 l e0] || _ ; # Bruxellesurile with0
+define ForeignLexOverridePatch154 [B r u k s e l l e s u r i1 l e] -> [b r u k s e1 l u r i l e] || _ ; # Bruxellesurile no0
+define ForeignLexOverridePatch155 [B r u0 k s e l l e0 s u0 r i1 l o0 r] -> [b r u0 k s e1 l u0 r i0 l o0 r] || _ ; # Bruxellesurilor with0
+define ForeignLexOverridePatch156 [B r u k s e l l e s u r i1 l o r] -> [b r u k s e1 l u r i l o r] || _ ; # Bruxellesurilor no0
+define ForeignLexOverridePatch157 [B r u1 k s e l l e0 s u0 l] -> [b r u0 k s e1 l u0 l] || _ ; # Bruxelles-ul with0
+define ForeignLexOverridePatch158 [B r u1 k s e l l e s u l] -> [b r u k s e1 l u l] || _ ; # Bruxelles-ul no0
+define ForeignLexOverridePatch159 [B r u1 k s e l l e0 s u1 l ui0] -> [b r u0 k s e1 l u0 l ui0] || _ ; # Bruxelles-ului with0
+define ForeignLexOverridePatch160 [B r u1 k s e l l e s u1 l ui] -> [b r u k s e1 l u l ui] || _ ; # Bruxelles-ului no0
+define ForeignLexOverridePatch161 [B r u1 k s e l l e0 s u0 r i1 l e0] -> [b r u0 k s e1 l u0 r i0 l e0] || _ ; # Bruxelles-urile with0
+define ForeignLexOverridePatch162 [B r u1 k s e l l e s u r i1 l e] -> [b r u k s e1 l u r i l e] || _ ; # Bruxelles-urile no0
+define ForeignLexOverridePatch163 [B r u1 k s e l l e0 s u0 r i1 l o0 r] -> [b r u0 k s e1 l u0 r i0 l o0 r] || _ ; # Bruxelles-urilor with0
+define ForeignLexOverridePatch164 [B r u1 k s e l l e s u r i1 l o r] -> [b r u k s e1 l u r i l o r] || _ ; # Bruxelles-urilor no0
+define ForeignLexOverridePatch165 [b r u1 k s e l] -> [b r u0 k s e1 l] || _ ; # bruxel with0
+define ForeignLexOverridePatch166 [b r u1 k s e l] -> [b r u k s e1 l] || _ ; # bruxel no0
+define ForeignLexOverridePatch167 [b r u1 k s e l u0 l] -> [b r u0 k s e1 l u0 l] || _ ; # bruxelul with0
+define ForeignLexOverridePatch168 [b r u1 k s e l u l] -> [b r u k s e1 l u l] || _ ; # bruxelul no0
+define ForeignLexOverridePatch169 [b r u0 k s e l u1 l ui0] -> [b r u0 k s e1 l u0 l ui0] || _ ; # bruxelului with0
+define ForeignLexOverridePatch170 [b r u k s e l u1 l ui] -> [b r u k s e1 l u l ui] || _ ; # bruxelului no0
+define ForeignLexOverridePatch171 [b r u0 k s e l u0 r i1 l e0] -> [b r u0 k s e1 l u0 r i0 l e0] || _ ; # bruxelurile with0
+define ForeignLexOverridePatch172 [b r u k s e l u r i1 l e] -> [b r u k s e1 l u r i l e] || _ ; # bruxelurile no0
+define ForeignLexOverridePatch173 [b r u0 k s e l u0 r i1 l o0 r] -> [b r u0 k s e1 l u0 r i0 l o0 r] || _ ; # bruxelurilor with0
+define ForeignLexOverridePatch174 [b r u k s e l u r i1 l o r] -> [b r u k s e1 l u r i l o r] || _ ; # bruxelurilor no0
+define ForeignLexOverridePatch175 [B r u1 k s e l] -> [b r u0 k s e1 l] || _ ; # Bruxel with0
+define ForeignLexOverridePatch176 [B r u1 k s e l] -> [b r u k s e1 l] || _ ; # Bruxel no0
+define ForeignLexOverridePatch177 [B r u1 k s e l u0 l] -> [b r u0 k s e1 l u0 l] || _ ; # Bruxelul with0
+define ForeignLexOverridePatch178 [B r u1 k s e l u l] -> [b r u k s e1 l u l] || _ ; # Bruxelul no0
+define ForeignLexOverridePatch179 [B r u0 k s e l u1 l ui0] -> [b r u0 k s e1 l u0 l ui0] || _ ; # Bruxelului with0
+define ForeignLexOverridePatch180 [B r u k s e l u1 l ui] -> [b r u k s e1 l u l ui] || _ ; # Bruxelului no0
+define ForeignLexOverridePatch181 [B r u0 k s e l u0 r i1 l e0] -> [b r u0 k s e1 l u0 r i0 l e0] || _ ; # Bruxelurile with0
+define ForeignLexOverridePatch182 [B r u k s e l u r i1 l e] -> [b r u k s e1 l u r i l e] || _ ; # Bruxelurile no0
+define ForeignLexOverridePatch183 [B r u0 k s e l u0 r i1 l o0 r] -> [b r u0 k s e1 l u0 r i0 l o0 r] || _ ; # Bruxelurilor with0
+define ForeignLexOverridePatch184 [B r u k s e l u r i1 l o r] -> [b r u k s e1 l u r i l o r] || _ ; # Bruxelurilor no0
+define ForeignLexOverridePatch185 [a0 e0 r] -> [ai e1 r] || _ ; # aer with0
+define ForeignLexOverridePatch186 [a e r] -> [ai e1 r] || _ ; # aer no0
+define ForeignLexOverridePatch187 [a0 e1 r u0 l] -> [ai e1 r u0 l] || _ ; # aerul with0
+define ForeignLexOverridePatch188 [a e1 r u l] -> [ai e1 r u l] || _ ; # aerul no0
+define ForeignLexOverridePatch189 [a0 e0 r u1 l ui0] -> [ai e1 r u0 l ui0] || _ ; # aerului with0
+define ForeignLexOverridePatch190 [a e r u1 l ui] -> [ai e1 r u l ui] || _ ; # aerului no0
+define ForeignLexOverridePatch191 [a0 e0 r u0 r i1 l e0] -> [ai e1 r u0 r i0 l e0] || _ ; # aerurile with0
+define ForeignLexOverridePatch192 [a e r u r i1 l e] -> [ai e1 r u r i l e] || _ ; # aerurile no0
+define ForeignLexOverridePatch193 [a0 e0 r u0 r i1 l o0 r] -> [ai e1 r u0 r i0 l o0 r] || _ ; # aerurilor with0
+define ForeignLexOverridePatch194 [a e r u r i1 l o r] -> [ai e1 r u r i l o r] || _ ; # aerurilor no0
+define ForeignLexOverridePatch195 [A e1 r] -> [ai e1 r] || _ ; # Aer with0
+define ForeignLexOverridePatch196 [A e1 r u0 l] -> [ai e1 r u0 l] || _ ; # Aerul with0
+define ForeignLexOverridePatch197 [A e1 r u l] -> [ai e1 r u l] || _ ; # Aerul no0
+define ForeignLexOverridePatch198 [A e0 r u1 l ui0] -> [ai e1 r u0 l ui0] || _ ; # Aerului with0
+define ForeignLexOverridePatch199 [A e r u1 l ui] -> [ai e1 r u l ui] || _ ; # Aerului no0
+define ForeignLexOverridePatch200 [A e0 r u0 r i1 l e0] -> [ai e1 r u0 r i0 l e0] || _ ; # Aerurile with0
+define ForeignLexOverridePatch201 [A e r u r i1 l e] -> [ai e1 r u r i l e] || _ ; # Aerurile no0
+define ForeignLexOverridePatch202 [A e0 r u0 r i1 l o0 r] -> [ai e1 r u0 r i0 l o0 r] || _ ; # Aerurilor with0
+define ForeignLexOverridePatch203 [A e r u r i1 l o r] -> [ai e1 r u r i l o r] || _ ; # Aerurilor no0
+define ForeignLexOverridePatch204 [o k ei] -> [o k ei1] || _ ; # ok with0
+define ForeignLexOverridePatch205 [o k u1 l] -> [o k ei1 u0 l] || _ ; # okul with0
+define ForeignLexOverridePatch206 [o k u1 l] -> [o k ei1 u l] || _ ; # okul no0
+define ForeignLexOverridePatch207 [o k u1 l ui0] -> [o k ei1 u0 l ui0] || _ ; # okului with0
+define ForeignLexOverridePatch208 [o k u1 l ui] -> [o k ei1 u l ui] || _ ; # okului no0
+define ForeignLexOverridePatch209 [o k u0 r i1 l e0] -> [o k ei1 u0 r i0 l e0] || _ ; # okurile with0
+define ForeignLexOverridePatch210 [o k u r i1 l e] -> [o k ei1 u r i l e] || _ ; # okurile no0
+define ForeignLexOverridePatch211 [o k u0 r i1 l o0 r] -> [o k ei1 u0 r i0 l o0 r] || _ ; # okurilor with0
+define ForeignLexOverridePatch212 [o k u r i1 l o r] -> [o k ei1 u r i l o r] || _ ; # okurilor no0
+define ForeignLexOverridePatch213 [O k u1 l] -> [o k ei1 u0 l] || _ ; # Okul with0
+define ForeignLexOverridePatch214 [O k u1 l] -> [o k ei1 u l] || _ ; # Okul no0
+define ForeignLexOverridePatch215 [O k u1 l ui0] -> [o k ei1 u0 l ui0] || _ ; # Okului with0
+define ForeignLexOverridePatch216 [O k u1 l ui] -> [o k ei1 u l ui] || _ ; # Okului no0
+define ForeignLexOverridePatch217 [O k u0 r i1 l e0] -> [o k ei1 u0 r i0 l e0] || _ ; # Okurile with0
+define ForeignLexOverridePatch218 [O k u r i1 l e] -> [o k ei1 u r i l e] || _ ; # Okurile no0
+define ForeignLexOverridePatch219 [O k u0 r i1 l o0 r] -> [o k ei1 u0 r i0 l o0 r] || _ ; # Okurilor with0
+define ForeignLexOverridePatch220 [O k u r i1 l o r] -> [o k ei1 u r i l o r] || _ ; # Okurilor no0
+define ForeignLexOverridePatch221 [O K u1 l] -> [o k ei1 u0 l] || _ ; # OKul with0
+define ForeignLexOverridePatch222 [O K u1 l] -> [o k ei1 u l] || _ ; # OKul no0
+define ForeignLexOverridePatch223 [O K u1 l ui0] -> [o k ei1 u0 l ui0] || _ ; # OKului with0
+define ForeignLexOverridePatch224 [O K u1 l ui] -> [o k ei1 u l ui] || _ ; # OKului no0
+define ForeignLexOverridePatch225 [O K u0 r i1 l e0] -> [o k ei1 u0 r i0 l e0] || _ ; # OKurile with0
+define ForeignLexOverridePatch226 [O K u r i1 l e] -> [o k ei1 u r i l e] || _ ; # OKurile no0
+define ForeignLexOverridePatch227 [O K u0 r i1 l o0 r] -> [o k ei1 u0 r i0 l o0 r] || _ ; # OKurilor with0
+define ForeignLexOverridePatch228 [O K u r i1 l o r] -> [o k ei1 u r i l o r] || _ ; # OKurilor no0
+define ForeignLexOverridePatch229 [ch r o1 m e0] -> [k r o1 m] || _ ; # chrome with0
+define ForeignLexOverridePatch230 [ch r o1 m e] -> [k r o1 m] || _ ; # chrome no0
+define ForeignLexOverridePatch231 [ch r o1 m eu1 l] -> [k r o1 m u0 l] || _ ; # chromeul with0
+define ForeignLexOverridePatch232 [ch r o1 m eu1 l] -> [k r o1 m u l] || _ ; # chromeul no0
+define ForeignLexOverridePatch233 [ch r o0 m eu1 l ui0] -> [k r o1 m u0 l ui0] || _ ; # chromeului with0
+define ForeignLexOverridePatch234 [ch r o m eu1 l ui] -> [k r o1 m u l ui] || _ ; # chromeului no0
+define ForeignLexOverridePatch235 [ch r o0 m eu0 r i1 l e0] -> [k r o1 m u0 r i0 l e0] || _ ; # chromeurile with0
+define ForeignLexOverridePatch236 [ch r o m eu r i1 l e] -> [k r o1 m u r i l e] || _ ; # chromeurile no0
+define ForeignLexOverridePatch237 [ch r o0 m eu0 r i1 l o0 r] -> [k r o1 m u0 r i0 l o0 r] || _ ; # chromeurilor with0
+define ForeignLexOverridePatch238 [ch r o m eu r i1 l o r] -> [k r o1 m u r i l o r] || _ ; # chromeurilor no0
+define ForeignLexOverridePatch239 [ch r o1 m e0 u0 l] -> [k r o1 m u0 l] || _ ; # chrome-ul with0
+define ForeignLexOverridePatch240 [ch r o1 m e u l] -> [k r o1 m u l] || _ ; # chrome-ul no0
+define ForeignLexOverridePatch241 [ch r o1 m e0 u1 l ui0] -> [k r o1 m u0 l ui0] || _ ; # chrome-ului with0
+define ForeignLexOverridePatch242 [ch r o1 m e u1 l ui] -> [k r o1 m u l ui] || _ ; # chrome-ului no0
+define ForeignLexOverridePatch243 [ch r o1 m e0 u0 r i1 l e0] -> [k r o1 m u0 r i0 l e0] || _ ; # chrome-urile with0
+define ForeignLexOverridePatch244 [ch r o1 m e u r i1 l e] -> [k r o1 m u r i l e] || _ ; # chrome-urile no0
+define ForeignLexOverridePatch245 [ch r o1 m e0 u0 r i1 l o0 r] -> [k r o1 m u0 r i0 l o0 r] || _ ; # chrome-urilor with0
+define ForeignLexOverridePatch246 [ch r o1 m e u r i1 l o r] -> [k r o1 m u r i l o r] || _ ; # chrome-urilor no0
+define ForeignLexOverridePatch247 [Ch r o1 m e0] -> [k r o1 m] || _ ; # Chrome with0
+define ForeignLexOverridePatch248 [Ch r o1 m e] -> [k r o1 m] || _ ; # Chrome no0
+define ForeignLexOverridePatch249 [Ch r o1 m eu1 l] -> [k r o1 m u0 l] || _ ; # Chromeul with0
+define ForeignLexOverridePatch250 [Ch r o1 m eu1 l] -> [k r o1 m u l] || _ ; # Chromeul no0
+define ForeignLexOverridePatch251 [Ch r o0 m eu1 l ui0] -> [k r o1 m u0 l ui0] || _ ; # Chromeului with0
+define ForeignLexOverridePatch252 [Ch r o m eu1 l ui] -> [k r o1 m u l ui] || _ ; # Chromeului no0
+define ForeignLexOverridePatch253 [Ch r o0 m eu0 r i1 l e0] -> [k r o1 m u0 r i0 l e0] || _ ; # Chromeurile with0
+define ForeignLexOverridePatch254 [Ch r o m eu r i1 l e] -> [k r o1 m u r i l e] || _ ; # Chromeurile no0
+define ForeignLexOverridePatch255 [Ch r o0 m eu0 r i1 l o0 r] -> [k r o1 m u0 r i0 l o0 r] || _ ; # Chromeurilor with0
+define ForeignLexOverridePatch256 [Ch r o m eu r i1 l o r] -> [k r o1 m u r i l o r] || _ ; # Chromeurilor no0
+define ForeignLexOverridePatch257 [Ch r o1 m e0 u0 l] -> [k r o1 m u0 l] || _ ; # Chrome-ul with0
+define ForeignLexOverridePatch258 [Ch r o1 m e u l] -> [k r o1 m u l] || _ ; # Chrome-ul no0
+define ForeignLexOverridePatch259 [Ch r o1 m e0 u1 l ui0] -> [k r o1 m u0 l ui0] || _ ; # Chrome-ului with0
+define ForeignLexOverridePatch260 [Ch r o1 m e u1 l ui] -> [k r o1 m u l ui] || _ ; # Chrome-ului no0
+define ForeignLexOverridePatch261 [Ch r o1 m e0 u0 r i1 l e0] -> [k r o1 m u0 r i0 l e0] || _ ; # Chrome-urile with0
+define ForeignLexOverridePatch262 [Ch r o1 m e u r i1 l e] -> [k r o1 m u r i l e] || _ ; # Chrome-urile no0
+define ForeignLexOverridePatch263 [Ch r o1 m e0 u0 r i1 l o0 r] -> [k r o1 m u0 r i0 l o0 r] || _ ; # Chrome-urilor with0
+define ForeignLexOverridePatch264 [Ch r o1 m e u r i1 l o r] -> [k r o1 m u r i l o r] || _ ; # Chrome-urilor no0
+define ForeignLexOverridePatch265 [ue0 e1 k e0 n d] -> [ui1 k e0 n d] || _ ; # weekend with0
+define ForeignLexOverridePatch266 [ue e1 k e n d] -> [ui1 k e n d] || _ ; # weekend no0
+define ForeignLexOverridePatch267 [ue0 e0 k e1 n d u0 l] -> [ui1 k e0 n d u0 l] || _ ; # weekendul with0
+define ForeignLexOverridePatch268 [ue e k e1 n d u l] -> [ui1 k e n d u l] || _ ; # weekendul no0
+define ForeignLexOverridePatch269 [ue0 e0 k e0 n d u1 l ui0] -> [ui1 k e0 n d u0 l ui0] || _ ; # weekendului with0
+define ForeignLexOverridePatch270 [ue e k e n d u1 l ui] -> [ui1 k e n d u l ui] || _ ; # weekendului no0
+define ForeignLexOverridePatch271 [ue0 e0 k e0 n d u0 r i1 l e0] -> [ui1 k e0 n d u0 r i0 l e0] || _ ; # weekendurile with0
+define ForeignLexOverridePatch272 [ue e k e n d u r i1 l e] -> [ui1 k e n d u r i l e] || _ ; # weekendurile no0
+define ForeignLexOverridePatch273 [ue0 e0 k e0 n d u0 r i1 l o0 r] -> [ui1 k e0 n d u0 r i0 l o0 r] || _ ; # weekendurilor with0
+define ForeignLexOverridePatch274 [ue e k e n d u r i1 l o r] -> [ui1 k e n d u r i l o r] || _ ; # weekendurilor no0
+define ForeignLexOverridePatch275 [ue0 e1 k e0 n d u0 l] -> [ui1 k e0 n d u0 l] || _ ; # weekend-ul with0
+define ForeignLexOverridePatch276 [ue e1 k e n d u l] -> [ui1 k e n d u l] || _ ; # weekend-ul no0
+define ForeignLexOverridePatch277 [ue0 e1 k e0 n d u1 l ui0] -> [ui1 k e0 n d u0 l ui0] || _ ; # weekend-ului with0
+define ForeignLexOverridePatch278 [ue e1 k e n d u1 l ui] -> [ui1 k e n d u l ui] || _ ; # weekend-ului no0
+define ForeignLexOverridePatch279 [ue0 e1 k e0 n d u0 r i1 l e0] -> [ui1 k e0 n d u0 r i0 l e0] || _ ; # weekend-urile with0
+define ForeignLexOverridePatch280 [ue e1 k e n d u r i1 l e] -> [ui1 k e n d u r i l e] || _ ; # weekend-urile no0
+define ForeignLexOverridePatch281 [ue0 e1 k e0 n d u0 r i1 l o0 r] -> [ui1 k e0 n d u0 r i0 l o0 r] || _ ; # weekend-urilor with0
+define ForeignLexOverridePatch282 [ue e1 k e n d u r i1 l o r] -> [ui1 k e n d u r i l o r] || _ ; # weekend-urilor no0
+define ForeignLexOverridePatch283 [W e0 e1 k e0 n d] -> [ui1 k e0 n d] || _ ; # Weekend with0
+define ForeignLexOverridePatch284 [W e e1 k e n d] -> [ui1 k e n d] || _ ; # Weekend no0
+define ForeignLexOverridePatch285 [W e0 e0 k e1 n d u0 l] -> [ui1 k e0 n d u0 l] || _ ; # Weekendul with0
+define ForeignLexOverridePatch286 [W e e k e1 n d u l] -> [ui1 k e n d u l] || _ ; # Weekendul no0
+define ForeignLexOverridePatch287 [W e0 e0 k e0 n d u1 l ui0] -> [ui1 k e0 n d u0 l ui0] || _ ; # Weekendului with0
+define ForeignLexOverridePatch288 [W e e k e n d u1 l ui] -> [ui1 k e n d u l ui] || _ ; # Weekendului no0
+define ForeignLexOverridePatch289 [W e0 e0 k e0 n d u0 r i1 l e0] -> [ui1 k e0 n d u0 r i0 l e0] || _ ; # Weekendurile with0
+define ForeignLexOverridePatch290 [W e e k e n d u r i1 l e] -> [ui1 k e n d u r i l e] || _ ; # Weekendurile no0
+define ForeignLexOverridePatch291 [W e0 e0 k e0 n d u0 r i1 l o0 r] -> [ui1 k e0 n d u0 r i0 l o0 r] || _ ; # Weekendurilor with0
+define ForeignLexOverridePatch292 [W e e k e n d u r i1 l o r] -> [ui1 k e n d u r i l o r] || _ ; # Weekendurilor no0
+define ForeignLexOverridePatch293 [W e0 e1 k e0 n d u0 l] -> [ui1 k e0 n d u0 l] || _ ; # Weekend-ul with0
+define ForeignLexOverridePatch294 [W e e1 k e n d u l] -> [ui1 k e n d u l] || _ ; # Weekend-ul no0
+define ForeignLexOverridePatch295 [W e0 e1 k e0 n d u1 l ui0] -> [ui1 k e0 n d u0 l ui0] || _ ; # Weekend-ului with0
+define ForeignLexOverridePatch296 [W e e1 k e n d u1 l ui] -> [ui1 k e n d u l ui] || _ ; # Weekend-ului no0
+define ForeignLexOverridePatch297 [W e0 e1 k e0 n d u0 r i1 l e0] -> [ui1 k e0 n d u0 r i0 l e0] || _ ; # Weekend-urile with0
+define ForeignLexOverridePatch298 [W e e1 k e n d u r i1 l e] -> [ui1 k e n d u r i l e] || _ ; # Weekend-urile no0
+define ForeignLexOverridePatch299 [W e0 e1 k e0 n d u0 r i1 l o0 r] -> [ui1 k e0 n d u0 r i0 l o0 r] || _ ; # Weekend-urilor with0
+define ForeignLexOverridePatch300 [W e e1 k e n d u r i1 l o r] -> [ui1 k e n d u r i l o r] || _ ; # Weekend-urilor no0
+define ForeignLexOverridePatch [
+ForeignLexOverridePatch1 .o.
+ForeignLexOverridePatch2 .o.
+ForeignLexOverridePatch3 .o.
+ForeignLexOverridePatch4 .o.
+ForeignLexOverridePatch5 .o.
+ForeignLexOverridePatch6 .o.
+ForeignLexOverridePatch7 .o.
+ForeignLexOverridePatch8 .o.
+ForeignLexOverridePatch9 .o.
+ForeignLexOverridePatch10 .o.
+ForeignLexOverridePatch11 .o.
+ForeignLexOverridePatch12 .o.
+ForeignLexOverridePatch13 .o.
+ForeignLexOverridePatch14 .o.
+ForeignLexOverridePatch15 .o.
+ForeignLexOverridePatch16 .o.
+ForeignLexOverridePatch17 .o.
+ForeignLexOverridePatch18 .o.
+ForeignLexOverridePatch19 .o.
+ForeignLexOverridePatch20 .o.
+ForeignLexOverridePatch21 .o.
+ForeignLexOverridePatch22 .o.
+ForeignLexOverridePatch23 .o.
+ForeignLexOverridePatch24 .o.
+ForeignLexOverridePatch25 .o.
+ForeignLexOverridePatch26 .o.
+ForeignLexOverridePatch27 .o.
+ForeignLexOverridePatch28 .o.
+ForeignLexOverridePatch29 .o.
+ForeignLexOverridePatch30 .o.
+ForeignLexOverridePatch31 .o.
+ForeignLexOverridePatch32 .o.
+ForeignLexOverridePatch33 .o.
+ForeignLexOverridePatch34 .o.
+ForeignLexOverridePatch35 .o.
+ForeignLexOverridePatch36 .o.
+ForeignLexOverridePatch37 .o.
+ForeignLexOverridePatch38 .o.
+ForeignLexOverridePatch39 .o.
+ForeignLexOverridePatch40 .o.
+ForeignLexOverridePatch41 .o.
+ForeignLexOverridePatch42 .o.
+ForeignLexOverridePatch43 .o.
+ForeignLexOverridePatch44 .o.
+ForeignLexOverridePatch45 .o.
+ForeignLexOverridePatch46 .o.
+ForeignLexOverridePatch47 .o.
+ForeignLexOverridePatch48 .o.
+ForeignLexOverridePatch49 .o.
+ForeignLexOverridePatch50 .o.
+ForeignLexOverridePatch51 .o.
+ForeignLexOverridePatch52 .o.
+ForeignLexOverridePatch53 .o.
+ForeignLexOverridePatch54 .o.
+ForeignLexOverridePatch55 .o.
+ForeignLexOverridePatch56 .o.
+ForeignLexOverridePatch57 .o.
+ForeignLexOverridePatch58 .o.
+ForeignLexOverridePatch59 .o.
+ForeignLexOverridePatch60 .o.
+ForeignLexOverridePatch61 .o.
+ForeignLexOverridePatch62 .o.
+ForeignLexOverridePatch63 .o.
+ForeignLexOverridePatch64 .o.
+ForeignLexOverridePatch65 .o.
+ForeignLexOverridePatch66 .o.
+ForeignLexOverridePatch67 .o.
+ForeignLexOverridePatch68 .o.
+ForeignLexOverridePatch69 .o.
+ForeignLexOverridePatch70 .o.
+ForeignLexOverridePatch71 .o.
+ForeignLexOverridePatch72 .o.
+ForeignLexOverridePatch73 .o.
+ForeignLexOverridePatch74 .o.
+ForeignLexOverridePatch75 .o.
+ForeignLexOverridePatch76 .o.
+ForeignLexOverridePatch77 .o.
+ForeignLexOverridePatch78 .o.
+ForeignLexOverridePatch79 .o.
+ForeignLexOverridePatch80 .o.
+ForeignLexOverridePatch81 .o.
+ForeignLexOverridePatch82 .o.
+ForeignLexOverridePatch83 .o.
+ForeignLexOverridePatch84 .o.
+ForeignLexOverridePatch85 .o.
+ForeignLexOverridePatch86 .o.
+ForeignLexOverridePatch87 .o.
+ForeignLexOverridePatch88 .o.
+ForeignLexOverridePatch89 .o.
+ForeignLexOverridePatch90 .o.
+ForeignLexOverridePatch91 .o.
+ForeignLexOverridePatch92 .o.
+ForeignLexOverridePatch93 .o.
+ForeignLexOverridePatch94 .o.
+ForeignLexOverridePatch95 .o.
+ForeignLexOverridePatch96 .o.
+ForeignLexOverridePatch97 .o.
+ForeignLexOverridePatch98 .o.
+ForeignLexOverridePatch99 .o.
+ForeignLexOverridePatch100 .o.
+ForeignLexOverridePatch101 .o.
+ForeignLexOverridePatch102 .o.
+ForeignLexOverridePatch103 .o.
+ForeignLexOverridePatch104 .o.
+ForeignLexOverridePatch105 .o.
+ForeignLexOverridePatch106 .o.
+ForeignLexOverridePatch107 .o.
+ForeignLexOverridePatch108 .o.
+ForeignLexOverridePatch109 .o.
+ForeignLexOverridePatch110 .o.
+ForeignLexOverridePatch111 .o.
+ForeignLexOverridePatch112 .o.
+ForeignLexOverridePatch113 .o.
+ForeignLexOverridePatch114 .o.
+ForeignLexOverridePatch115 .o.
+ForeignLexOverridePatch116 .o.
+ForeignLexOverridePatch117 .o.
+ForeignLexOverridePatch118 .o.
+ForeignLexOverridePatch119 .o.
+ForeignLexOverridePatch120 .o.
+ForeignLexOverridePatch121 .o.
+ForeignLexOverridePatch122 .o.
+ForeignLexOverridePatch123 .o.
+ForeignLexOverridePatch124 .o.
+ForeignLexOverridePatch125 .o.
+ForeignLexOverridePatch126 .o.
+ForeignLexOverridePatch127 .o.
+ForeignLexOverridePatch128 .o.
+ForeignLexOverridePatch129 .o.
+ForeignLexOverridePatch130 .o.
+ForeignLexOverridePatch131 .o.
+ForeignLexOverridePatch132 .o.
+ForeignLexOverridePatch133 .o.
+ForeignLexOverridePatch134 .o.
+ForeignLexOverridePatch135 .o.
+ForeignLexOverridePatch136 .o.
+ForeignLexOverridePatch137 .o.
+ForeignLexOverridePatch138 .o.
+ForeignLexOverridePatch139 .o.
+ForeignLexOverridePatch140 .o.
+ForeignLexOverridePatch141 .o.
+ForeignLexOverridePatch142 .o.
+ForeignLexOverridePatch143 .o.
+ForeignLexOverridePatch144 .o.
+ForeignLexOverridePatch145 .o.
+ForeignLexOverridePatch146 .o.
+ForeignLexOverridePatch147 .o.
+ForeignLexOverridePatch148 .o.
+ForeignLexOverridePatch149 .o.
+ForeignLexOverridePatch150 .o.
+ForeignLexOverridePatch151 .o.
+ForeignLexOverridePatch152 .o.
+ForeignLexOverridePatch153 .o.
+ForeignLexOverridePatch154 .o.
+ForeignLexOverridePatch155 .o.
+ForeignLexOverridePatch156 .o.
+ForeignLexOverridePatch157 .o.
+ForeignLexOverridePatch158 .o.
+ForeignLexOverridePatch159 .o.
+ForeignLexOverridePatch160 .o.
+ForeignLexOverridePatch161 .o.
+ForeignLexOverridePatch162 .o.
+ForeignLexOverridePatch163 .o.
+ForeignLexOverridePatch164 .o.
+ForeignLexOverridePatch165 .o.
+ForeignLexOverridePatch166 .o.
+ForeignLexOverridePatch167 .o.
+ForeignLexOverridePatch168 .o.
+ForeignLexOverridePatch169 .o.
+ForeignLexOverridePatch170 .o.
+ForeignLexOverridePatch171 .o.
+ForeignLexOverridePatch172 .o.
+ForeignLexOverridePatch173 .o.
+ForeignLexOverridePatch174 .o.
+ForeignLexOverridePatch175 .o.
+ForeignLexOverridePatch176 .o.
+ForeignLexOverridePatch177 .o.
+ForeignLexOverridePatch178 .o.
+ForeignLexOverridePatch179 .o.
+ForeignLexOverridePatch180 .o.
+ForeignLexOverridePatch181 .o.
+ForeignLexOverridePatch182 .o.
+ForeignLexOverridePatch183 .o.
+ForeignLexOverridePatch184 .o.
+ForeignLexOverridePatch185 .o.
+ForeignLexOverridePatch186 .o.
+ForeignLexOverridePatch187 .o.
+ForeignLexOverridePatch188 .o.
+ForeignLexOverridePatch189 .o.
+ForeignLexOverridePatch190 .o.
+ForeignLexOverridePatch191 .o.
+ForeignLexOverridePatch192 .o.
+ForeignLexOverridePatch193 .o.
+ForeignLexOverridePatch194 .o.
+ForeignLexOverridePatch195 .o.
+ForeignLexOverridePatch196 .o.
+ForeignLexOverridePatch197 .o.
+ForeignLexOverridePatch198 .o.
+ForeignLexOverridePatch199 .o.
+ForeignLexOverridePatch200 .o.
+ForeignLexOverridePatch201 .o.
+ForeignLexOverridePatch202 .o.
+ForeignLexOverridePatch203 .o.
+ForeignLexOverridePatch204 .o.
+ForeignLexOverridePatch205 .o.
+ForeignLexOverridePatch206 .o.
+ForeignLexOverridePatch207 .o.
+ForeignLexOverridePatch208 .o.
+ForeignLexOverridePatch209 .o.
+ForeignLexOverridePatch210 .o.
+ForeignLexOverridePatch211 .o.
+ForeignLexOverridePatch212 .o.
+ForeignLexOverridePatch213 .o.
+ForeignLexOverridePatch214 .o.
+ForeignLexOverridePatch215 .o.
+ForeignLexOverridePatch216 .o.
+ForeignLexOverridePatch217 .o.
+ForeignLexOverridePatch218 .o.
+ForeignLexOverridePatch219 .o.
+ForeignLexOverridePatch220 .o.
+ForeignLexOverridePatch221 .o.
+ForeignLexOverridePatch222 .o.
+ForeignLexOverridePatch223 .o.
+ForeignLexOverridePatch224 .o.
+ForeignLexOverridePatch225 .o.
+ForeignLexOverridePatch226 .o.
+ForeignLexOverridePatch227 .o.
+ForeignLexOverridePatch228 .o.
+ForeignLexOverridePatch229 .o.
+ForeignLexOverridePatch230 .o.
+ForeignLexOverridePatch231 .o.
+ForeignLexOverridePatch232 .o.
+ForeignLexOverridePatch233 .o.
+ForeignLexOverridePatch234 .o.
+ForeignLexOverridePatch235 .o.
+ForeignLexOverridePatch236 .o.
+ForeignLexOverridePatch237 .o.
+ForeignLexOverridePatch238 .o.
+ForeignLexOverridePatch239 .o.
+ForeignLexOverridePatch240 .o.
+ForeignLexOverridePatch241 .o.
+ForeignLexOverridePatch242 .o.
+ForeignLexOverridePatch243 .o.
+ForeignLexOverridePatch244 .o.
+ForeignLexOverridePatch245 .o.
+ForeignLexOverridePatch246 .o.
+ForeignLexOverridePatch247 .o.
+ForeignLexOverridePatch248 .o.
+ForeignLexOverridePatch249 .o.
+ForeignLexOverridePatch250 .o.
+ForeignLexOverridePatch251 .o.
+ForeignLexOverridePatch252 .o.
+ForeignLexOverridePatch253 .o.
+ForeignLexOverridePatch254 .o.
+ForeignLexOverridePatch255 .o.
+ForeignLexOverridePatch256 .o.
+ForeignLexOverridePatch257 .o.
+ForeignLexOverridePatch258 .o.
+ForeignLexOverridePatch259 .o.
+ForeignLexOverridePatch260 .o.
+ForeignLexOverridePatch261 .o.
+ForeignLexOverridePatch262 .o.
+ForeignLexOverridePatch263 .o.
+ForeignLexOverridePatch264 .o.
+ForeignLexOverridePatch265 .o.
+ForeignLexOverridePatch266 .o.
+ForeignLexOverridePatch267 .o.
+ForeignLexOverridePatch268 .o.
+ForeignLexOverridePatch269 .o.
+ForeignLexOverridePatch270 .o.
+ForeignLexOverridePatch271 .o.
+ForeignLexOverridePatch272 .o.
+ForeignLexOverridePatch273 .o.
+ForeignLexOverridePatch274 .o.
+ForeignLexOverridePatch275 .o.
+ForeignLexOverridePatch276 .o.
+ForeignLexOverridePatch277 .o.
+ForeignLexOverridePatch278 .o.
+ForeignLexOverridePatch279 .o.
+ForeignLexOverridePatch280 .o.
+ForeignLexOverridePatch281 .o.
+ForeignLexOverridePatch282 .o.
+ForeignLexOverridePatch283 .o.
+ForeignLexOverridePatch284 .o.
+ForeignLexOverridePatch285 .o.
+ForeignLexOverridePatch286 .o.
+ForeignLexOverridePatch287 .o.
+ForeignLexOverridePatch288 .o.
+ForeignLexOverridePatch289 .o.
+ForeignLexOverridePatch290 .o.
+ForeignLexOverridePatch291 .o.
+ForeignLexOverridePatch292 .o.
+ForeignLexOverridePatch293 .o.
+ForeignLexOverridePatch294 .o.
+ForeignLexOverridePatch295 .o.
+ForeignLexOverridePatch296 .o.
+ForeignLexOverridePatch297 .o.
+ForeignLexOverridePatch298 .o.
+ForeignLexOverridePatch299 .o.
+ForeignLexOverridePatch300
+];

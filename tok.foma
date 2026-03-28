@@ -1,0 +1,70 @@
+define CaseVariants 
+a -> a|A ,
+ă -> ă|Ă ,
+â -> â|Â ,
+b -> b|B ,
+c -> c|C ,
+d -> d|D ,
+e -> e|E ,
+f -> f|F ,
+g -> g|G ,
+h -> h|H ,
+i -> i|I ,
+î -> î|Î ,
+j -> j|J ,
+k -> k|K ,
+l -> l|L ,
+m -> m|M ,
+n -> n|N ,
+o -> o|O ,
+p -> p|P ,
+q -> q|Q ,
+r -> r|R ,
+s -> s|S ,
+ș -> ș|Ș|ş|Ş ,
+t -> t|T ,
+ț -> ț|Ț|ţ|Ţ ,
+u -> u|U ,
+v -> v|V ,
+w -> w|W ,
+x -> x|X ,
+y -> y|Y ,
+z -> z|Z ;
+
+define ConsonantLetterSequence 
+[b|c|d|f|g|h|j|k|l|m|n|p|q|r|s|ș|ş|t|ț|ţ|v|w|x|z]+ ;
+
+define THLetterSequence [t h]|[T h]|[t H]|[T H];
+
+define LetterSequence 
+[ConsonantLetterSequence .o. CaseVariants].l - THLetterSequence ;
+
+define Letter a|A|ă|Ă|â|Â|b|B|c|C|d|D|e|E|f|F|g|G|h|H|i|I|î|Î|j|J|k|K|l|L|m|M|n|N|o|O|p|P|q|Q|r|R|s|S|ș|Ș|ş|Ş|t|T|ț|Ț|ţ|Ţ|u|U|v|V|w|W|x|X|y|Y|z|Z;
+
+define NZDigit 1|2|3|4|5|6|7|8|9;
+define Digit %0|NZDigit;
+
+define UnformattedNumber [Digit Digit*] ;
+define Number  UnformattedNumber;
+define DecimalSeparator %.|%,;
+
+define WordJoiner %-|%'|’;
+define Word Letter+ [WordJoiner Letter+]* ;
+
+define Stage1 
+Number @-> ... num || _ ,,
+Word @-> ... word || _ .#. | \Letter ,,
+\[Letter | Digit] @-> ... sym || _ ;
+
+define Stage2 
+word -> lseq || [.#.|word|num|sym] LetterSequence _ ,,
+sym -> num || [sym|.#.] %- _ Digit,
+sym -> num || [sym|.#.] %+ _ Digit,
+num DecimalSeparator _ Digit+,,
+num -> dig || Digit^16 _ ;
+
+source unicodechars.foma
+
+regex UnicodeToNativeTranslitTok .o.
+Stage1 .o.
+Stage2;

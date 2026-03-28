@@ -1,0 +1,3 @@
+regex 
+character:caracter %%d |
+capital:majuscula %%c ;

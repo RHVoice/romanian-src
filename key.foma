@@ -1,0 +1,83 @@
+define NZDigit 
+1:unu |
+2:doi |
+3:trei |
+4:patru |
+5:cinci |
+6:sase |
+7:sapte |
+8:opt |
+9:noua ;
+
+define Digit [%0 : zero] | NZDigit;
+
+define Number 
+NZDigit |
+[[1:0] [
+%0:zece |
+1:unsprezece |
+2:doisprezece |
+3:treisprezece |
+4:paisprezece |
+5:cincisprezece |
+6:saisprezece |
+7:saptesprezece |
+8:optsprezece |
+9:nouasprezece]] |
+[[2:douazeci] [%0:0 | NZDigit]] ;
+
+define Plus %+ : plus;
+define Minus %- : minus;
+define Slash %/ : slash;
+define BackSlash %\ : backslash;
+define Star %* : asterisc;
+define Dot %. : punct;
+define SpecialChar Plus | Minus | Slash | BackSlash | Star | Dot;
+
+define Enter {enter} : enter;
+
+define OtherKey 
+{underscore} : underscore |
+{double-quote} : ghilimele |
+{alt} : alt |
+{control} : control |
+{hyper} : hyper |
+{meta} : meta |
+{shift} : shift |
+{super} : super |
+{backspace} : [back space] |
+{break} : break |
+{delete} : delete |
+{down} : jos |
+{end} : end |
+Enter |
+{escape} : escape |
+{home} : home |
+{insert} : insert |
+{left} : stanga |
+{menu} : meniu |
+{next} : urmator |
+{num-lock} : [num lock] |
+{pause} : pauza |
+{print} : print |
+{prior} : anterior |
+{return} : return |
+{right} : dreapta |
+{scroll-lock} : [scroll lock] |
+{space} : spatiu |
+{tab} : tab |
+{up} : sus |
+{window} : windows ;
+
+define KPKey 
+[{kp-} : 0] [Digit | Plus | Minus | Star | Slash | Dot | Enter];
+
+define FKey 
+f:ef Number ;
+
+define LetterKey [s:es | S:es | l:l | L:l | r:er | R:er | m:em | M:em | n:en | N:en | f:fe | F:fe] ;
+
+define Key 
+KPKey | FKey | SpecialChar | OtherKey | LetterKey;
+
+regex Key;

@@ -1,0 +1,4 @@
+define Vowel a0 | a1 | e0 | e1 | i0 | i1 | o0 | o1 | u0 | u1 | ih0 | ih1 | y0 | y1 | ea0 | ea1 | oa0 | oa1 | ai0 | ai1 | au0 | au1 | ei0 | ei1 | eu0 | eu1 | oi0 | oi1 | ou0 | ou1 | ui0 | ui1 | ia0 | ia1 | ie0 | ie1 | io0 | io1 | iu0 | iu1 | ua0 | ua1 | ue0 | ue1 | uo0 | uo1 ;
+
+regex 
+[..] -> %. || Vowel _ [\Vowel]* Vowel ;

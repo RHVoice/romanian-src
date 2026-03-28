@@ -1,0 +1,80 @@
+define UnstressedVowelPhonem [a | e | i | o | u | ih | y | ea | oa | ai | au | ihi | ihu | yi | yu | ei | eu | oi | ou | ui | ia | ie | io | iu | ua | ue | uo ] ;
+
+define StressBoundaryEnd .#. | %- ;
+
+define setStress [a:a1|
+e:e1|
+i:i1|
+o:o1|
+u:u1|
+ih:ih1|
+y:y1|
+ea:ea1|
+oa:oa1|
+ai:ai1|
+au:au1|
+ihi:ihi1|
+ihu:ihu1|
+yi:yi1|
+yu:yu1|
+ei:ei1|
+eu:eu1|
+oi:oi1|
+ou:ou1|
+ui:ui1|
+ia:ia1|
+ie:ie1|
+io:io1|
+iu:iu1|
+ua:ua1|
+ue:ue1|
+uo:uo1
+];
+
+define procStressG2p setStress @-> ||
+_ \UnstressedVowelPhonem+ UnstressedVowelPhonem+ StressBoundaryEnd,,
+_ \UnstressedVowelPhonem+ UnstressedVowelPhonem+ \UnstressedVowelPhonem+ StressBoundaryEnd,,
+.#. \UnstressedVowelPhonem+ _ \UnstressedVowelPhonem+ .#.;
+
+define procStressLseq setStress @-> ||
+_ \UnstressedVowelPhonem+ .#. ,,
+_  .#.;
+
+
+define procStress2 [a:a0|
+e:e0|
+i:i0|
+o:o0|
+u:u0|
+ih:ih0|
+y:y0|
+ea:ea0|
+oa:oa0|
+ai:ai0|
+au:au0|
+ihi:ihi0|
+ihu:ihu0|
+yi:yi0|
+yu:yu0|
+ei:ei0|
+eu:eu0|
+oi:oi0|
+ou:ou0|
+ui:ui0|
+ia:ia0|
+ie:ie0|
+io:io0|
+iu:iu0|
+ua:ua0|
+ue:ue0|
+uo:uo0
+] @-> || _ ;
+
+# Short final i after a consonant is represented as internal phone "is".
+# Keep stressed final i intact (i1), by only rewriting i0 here.
+# Exception: words ending in soft "ci" should end in "ch", without trailing "is".
+define ShortIFinalAfterConsonant [
+b | ch | d | dzh | f | g | h | j | k | l | m | n | p | r | s | sh | t | ts | v | z | zh
+];
+define DropFinalSoftCI i0:0 @-> || ch _ .#. ;
+define ForceFinalShortIPatch [DropFinalSoftCI .o. i0:is @-> || ShortIFinalAfterConsonant _ .#.] ;

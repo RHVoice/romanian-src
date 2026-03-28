@@ -1,0 +1,42 @@
+define LetterLseq [
+a:a |
+ă:ih |
+â:[y d i n a] |
+î:[y d i n i] |
+b:[b e] |
+c:[ch e] |
+d:[d e] |
+e:e |
+f:[f e] |
+g:[g e] |
+h:[h a sh] |
+i:i |
+j:[zh e] |
+k:[k a] |
+l:[l e] |
+m:[m e] |
+n:[n e] |
+o:o |
+p:[p e] |
+q:[ch iu] |
+r:[r e] |
+s:[s e] |
+ș:[sh e] |
+ş:[sh e] |
+t:[t e] |
+ț:[ts e] |
+ţ:[ts e] |
+u:u |
+v:[v e] |
+w:[d u b l u v e] |
+x:[i k s] |
+y:[i g r e k] |
+z:[z e t] ] ;
+
+source stress.foma
+source unicodechars.foma
+
+define TranscribeLetterSequence LetterLseq|UnicodeLseq -> || _ ;
+
+regex TranscribeLetterSequence .o.
+procStressLseq .o. procStress2;

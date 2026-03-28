@@ -1,0 +1,109 @@
+# Unicode helpers for Romanian:
+# - fold foreign grave/acute/circumflex Latin letters to base letters
+# - keep Romanian diacritics (ă â î ș ț) unchanged
+# - in letter-reading mode, announce grav/ascutit/circumflex
+
+# For g2p:
+define UnicodeToNativeTranslit 
+[%À|%Á|%à|%á] -> {a} || _ ,,
+[%È|%É|%Ê|%è|%é|%ê] -> {e} || _ ,,
+[%Ì|%Í|%ì|%í] -> {i} || _ ,,
+[%Ò|%Ó|%Ô|%ò|%ó|%ô] -> {o} || _ ,,
+[%Ù|%Ú|%Û|%ù|%ú|%û] -> {u} || _ ,,
+[%Ỳ|%Ý|%Ŷ|%ỳ|%ý|%ŷ] -> {y} || _ ,,
+[%Ć|%Ĉ|%ć|%ĉ] -> {c} || _ ,,
+[%Ĝ|%ĝ] -> {g} || _ ,,
+[%Ĥ|%ĥ] -> {h} || _ ,,
+[%Ĵ|%ĵ] -> {j} || _ ,,
+[%Ĺ|%ĺ] -> {l} || _ ,,
+[%Ń|%ń] -> {n} || _ ,,
+[%Ŕ|%ŕ] -> {r} || _ ,,
+[%Ś|%Ŝ|%ś|%ŝ] -> {s} || _ ,,
+[%Ŵ|%ŵ] -> {w} || _ ,,
+[%Ź|%ź] -> {z} || _ ;
+
+# For tok:
+define UnicodeToNativeTranslitTok 
+[%À|%Á|%à|%á] -> a || _ ,,
+[%È|%É|%Ê|%è|%é|%ê] -> e || _ ,,
+[%Ì|%Í|%ì|%í] -> i || _ ,,
+[%Ò|%Ó|%Ô|%ò|%ó|%ô] -> o || _ ,,
+[%Ù|%Ú|%Û|%ù|%ú|%û] -> u || _ ,,
+[%Ỳ|%Ý|%Ŷ|%ỳ|%ý|%ŷ] -> y || _ ,,
+[%Ć|%Ĉ|%ć|%ĉ] -> c || _ ,,
+[%Ĝ|%ĝ] -> g || _ ,,
+[%Ĥ|%ĥ] -> h || _ ,,
+[%Ĵ|%ĵ] -> j || _ ,,
+[%Ĺ|%ĺ] -> l || _ ,,
+[%Ń|%ń] -> n || _ ,,
+[%Ŕ|%ŕ] -> r || _ ,,
+[%Ś|%Ŝ|%ś|%ŝ] -> s || _ ,,
+[%Ŵ|%ŵ] -> w || _ ,,
+[%Ź|%ź] -> z || _ ;
+
+# For downcase:
+define UnicodeDowncase UnicodeToNativeTranslitTok;
+
+# For spelling:
+define UnicodeSpell [
+[%À|%à]:[a grav] |
+[%È|%è]:[e grav] |
+[%Ì|%ì]:[i grav] |
+[%Ò|%ò]:[o grav] |
+[%Ù|%ù]:[u grav] |
+[%Ỳ|%ỳ]:[igrec grav] |
+[%Á|%á]:[a ascuțit] |
+[%É|%é]:[e ascuțit] |
+[%Í|%í]:[i ascuțit] |
+[%Ó|%ó]:[o ascuțit] |
+[%Ú|%ú]:[u ascuțit] |
+[%Ý|%ý]:[igrec ascuțit] |
+[%Ć|%ć]:[ce ascuțit] |
+[%Ĺ|%ĺ]:[el ascuțit] |
+[%Ń|%ń]:[en ascuțit] |
+[%Ŕ|%ŕ]:[er ascuțit] |
+[%Ś|%ś]:[es ascuțit] |
+[%Ź|%ź]:[zet ascuțit] |
+[%Ê|%ê]:[e circumflex] |
+[%Ô|%ô]:[o circumflex] |
+[%Û|%û]:[u circumflex] |
+[%Ŷ|%ŷ]:[igrec circumflex] |
+[%Ĉ|%ĉ]:[ce circumflex] |
+[%Ĝ|%ĝ]:[ghe circumflex] |
+[%Ĥ|%ĥ]:[haș circumflex] |
+[%Ĵ|%ĵ]:[je circumflex] |
+[%Ŝ|%ŝ]:[es circumflex] |
+[%Ŵ|%ŵ]:[dubluve circumflex]
+];
+
+# For letter-sequence mode:
+define UnicodeLseq [
+[%À|%à]:[a g r a v] |
+[%È|%è]:[e g r a v] |
+[%Ì|%ì]:[i g r a v] |
+[%Ò|%ò]:[o g r a v] |
+[%Ù|%ù]:[u g r a v] |
+[%Ỳ|%ỳ]:[i g r e k g r a v] |
+[%Á|%á]:[a a s k u ts i t] |
+[%É|%é]:[e a s k u ts i t] |
+[%Í|%í]:[i a s k u ts i t] |
+[%Ó|%ó]:[o a s k u ts i t] |
+[%Ú|%ú]:[u a s k u ts i t] |
+[%Ý|%ý]:[i g r e k a s k u ts i t] |
+[%Ć|%ć]:[ch e a s k u ts i t] |
+[%Ĺ|%ĺ]:[e l a s k u ts i t] |
+[%Ń|%ń]:[e n a s k u ts i t] |
+[%Ŕ|%ŕ]:[e r a s k u ts i t] |
+[%Ś|%ś]:[e s a s k u ts i t] |
+[%Ź|%ź]:[z e t a s k u ts i t] |
+[%Ê|%ê]:[e ch i r k u m f l e k s] |
+[%Ô|%ô]:[o ch i r k u m f l e k s] |
+[%Û|%û]:[u ch i r k u m f l e k s] |
+[%Ŷ|%ŷ]:[i g r e k ch i r k u m f l e k s] |
+[%Ĉ|%ĉ]:[ch e ch i r k u m f l e k s] |
+[%Ĝ|%ĝ]:[g e ch i r k u m f l e k s] |
+[%Ĥ|%ĥ]:[h a sh ch i r k u m f l e k s] |
+[%Ĵ|%ĵ]:[zh e ch i r k u m f l e k s] |
+[%Ŝ|%ŝ]:[e s ch i r k u m f l e k s] |
+[%Ŵ|%ŵ]:[d u b l u v e ch i r k u m f l e k s]
+];

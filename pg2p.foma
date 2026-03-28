@@ -1,0 +1,109 @@
+# Pronounce one-letter utterances as letters.
+define AEIConvert [
+a:[a1] |
+e:[e1] |
+i:[i1]]
+@-> || .#. _ .#.;
+
+define LLetterConvert [
+l:[e1 l] |
+L:[e1 l]]
+@-> || .#. _ .#.;
+
+define DropOricariaFirstI i0 -> 0 || o0 r _ k ih1 r ia0 ;
+define DropOricuiFirstI1 i1 -> 0 || [o | o0 | o1] r _ k [ui | ui0 | ui1] ;
+define DropOricuiFirstI0 i0 -> 0 || [o | o0 | o1] r _ k [ui | ui0 | ui1] ;
+define DropOricareiaFirstI1 i1 -> 0 || [o | o0 | o1] r _ k ih1 r [ei | ei0 | ei1] [a | a0 | a1] ;
+define DropOricareiaFirstI0 i0 -> 0 || [o | o0 | o1] r _ k ih1 r [ei | ei0 | ei1] [a | a0 | a1] ;
+define ForceCinciCompoundShortI i0 -> is || ch [i | i0 | i1] n ch _ [z | s] ;
+define ForceZZToTS z z -> ts || _ ;
+define SHXAfterDe shx -> shk || d [e | e0 | e1] _ ;
+define SHXDefault shx -> sh || _ ;
+define ConvertSHPairToCedilla [s h] -> [sh] || _ ;
+define RevertSHLetterName sh -> [s h] || [e | e0 | e1] _ [a | a0 | a1] sh ;
+define RestoreSHXAfterDe shk -> [s h] || _ ;
+
+define FixPicior1 io0 -> o0 || p i1 ch _ r ;
+define FixPicior2 io1 -> o1 || p i0 ch _ r u0 l ;
+define FixPicior3 io0 -> o0 || p i0 ch _ r u1 l ui0 ;
+
+define FixPPicior1 io0 -> o0 || p p i1 ch _ r ;
+define FixPPicior2 io1 -> o1 || p p i0 ch _ r u0 l ;
+define FixPPicior3 io0 -> o0 || p p i0 ch _ r u1 l ui0 ;
+
+define FixGoogleLower [g o0 o1 g l e0] -> [g u1 g ih0 l] || _ ;
+define FixGoogleUpper [G o0 o1 g l e0] -> [g u1 g ih0 l] || _ ;
+define FixGmailLower [g m ai1 l] -> [dzh i0 m ei1 l] || _ ;
+define FixGmailUpper [G m ai1 l] -> [dzh i0 m ei1 l] || _ ;
+define FixDrive [d r i1 v e0] -> [d r ai1 v] || _ ;
+define FixFirefox [f i0 r e1 f o0 k s] -> [f ai1 ih0 r f o0 k s] || _ ;
+define FixBruxelles [b r u1 k s e l l e0 s] -> [b r u0 k s e1 l] || _ ;
+define FixBruxellesAlt [b r u1 k s e l l e s] -> [b r u0 k s e1 l] || _ ;
+define FixBruxel [b r u1 k s e0 l] -> [b r u0 k s e1 l] || _ ;
+define FixBruxelAlt [b r u1 k s e l] -> [b r u0 k s e1 l] || _ ;
+define FixAerLower0 [a0 e0 r] -> [a ie1 r] || _ ;
+define FixAerLower1 [a0 e1 r] -> [a ie1 r] || _ ;
+define FixAerLowerPlain [a e r] -> [a ie1 r] || _ ;
+define FixAerUpper [A e1 r] -> [a ie1 r] || _ ;
+define FixAerLexAi0 [ai0 e1 r] -> [a ie1 r] || _ ;
+define FixAerLexAi0Alt [ai0 e0 r] -> [a ie1 r] || _ ;
+define FixChromeBase [k r [o | o0 | o1] m [e | e0 | e1]] -> [k r o1 m] || _ ;
+define FixChromeULJoin [k r [o | o0 | o1] m [eu | eu0 | eu1] l] -> [k r o1 m u0 l] || _ ;
+define FixChromeULSplit [k r [o | o0 | o1] m [e | e0 | e1] [u | u0 | u1] l] -> [k r o1 m u0 l] || _ ;
+define FixChromeULUIJoin [k r [o | o0 | o1] m [eu | eu0 | eu1] l [ui | ui0 | ui1]] -> [k r o1 m u0 l ui0] || _ ;
+define FixChromeULUISplit [k r [o | o0 | o1] m [e | e0 | e1] [u | u0 | u1] l [ui | ui0 | ui1]] -> [k r o1 m u0 l ui0] || _ ;
+define FixChromeURILEJoin [k r [o | o0 | o1] m [eu | eu0 | eu1] r [i | i0 | i1] l [e | e0 | e1]] -> [k r o1 m u0 r i0 l e0] || _ ;
+define FixChromeURILESplit [k r [o | o0 | o1] m [e | e0 | e1] [u | u0 | u1] r [i | i0 | i1] l [e | e0 | e1]] -> [k r o1 m u0 r i0 l e0] || _ ;
+define FixChromeURILORJoin [k r [o | o0 | o1] m [eu | eu0 | eu1] r [i | i0 | i1] l [o | o0 | o1] r] -> [k r o1 m u0 r i0 l o0 r] || _ ;
+define FixChromeURILORSplit [k r [o | o0 | o1] m [e | e0 | e1] [u | u0 | u1] r [i | i0 | i1] l [o | o0 | o1] r] -> [k r o1 m u0 r i0 l o0 r] || _ ;
+
+source foreign_pg2p_patch.foma
+
+define CustomWordPatch [
+ForeignLexOverridePatch .o.
+DropOricariaFirstI .o.
+DropOricuiFirstI1 .o.
+DropOricuiFirstI0 .o.
+DropOricareiaFirstI1 .o.
+DropOricareiaFirstI0 .o.
+ForceCinciCompoundShortI .o.
+ForceZZToTS .o.
+SHXAfterDe .o.
+SHXDefault .o.
+ConvertSHPairToCedilla .o.
+RevertSHLetterName .o.
+RestoreSHXAfterDe .o.
+FixPicior1 .o.
+FixPicior2 .o.
+FixPicior3 .o.
+FixPPicior1 .o.
+FixPPicior2 .o.
+FixPPicior3 .o.
+FixGoogleLower .o.
+FixGoogleUpper .o.
+FixGmailLower .o.
+FixGmailUpper .o.
+FixDrive .o.
+FixFirefox .o.
+FixBruxelles .o.
+FixBruxellesAlt .o.
+FixBruxel .o.
+FixBruxelAlt .o.
+FixAerLower0 .o.
+FixAerLower1 .o.
+FixAerLowerPlain .o.
+FixAerUpper .o.
+FixAerLexAi0 .o.
+FixAerLexAi0Alt .o.
+FixChromeBase .o.
+FixChromeULJoin .o.
+FixChromeULSplit .o.
+FixChromeULUIJoin .o.
+FixChromeULUISplit .o.
+FixChromeURILEJoin .o.
+FixChromeURILESplit .o.
+FixChromeURILORJoin .o.
+FixChromeURILORSplit
+];
+
+regex AEIConvert .o. LLetterConvert .o. CustomWordPatch;

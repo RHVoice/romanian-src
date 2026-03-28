@@ -1,0 +1,87 @@
+define ProcNumChar [ %-:minus |
+%+: plus |
+%.: punct |
+%,: virgulă ] ;
+
+define NZDigit 1|2|3|4|5|6|7|8|9;
+define Digit %0|NZDigit;
+define UnformattedNumber [ Digit Digit^<16];
+define Number  UnformattedNumber;
+
+
+define Insertzeros 
+[%0] -> zero || [ .#. | [.#. %0+]] _ ;
+
+define InsertThousands 
+[..] -> mii || Digit _ Digit^3 .#.  ;
+
+define InsertMillions 
+[..] -> milioane || Digit _ Digit^3 mii;
+
+define InsertBillions 
+[..] -> miliarde || Digit _ Digit^3 milioane;
+
+define InsertTrillions 
+[..] -> trilioane || Digit _ Digit^3 miliarde;
+
+define RemoveSkippedParts 
+%0 %0 %0 [mii|milioane|miliarde|trilioane] -> 0 ;
+
+define Units %0:0|1:unu|2:doi|3:trei|4:patru|5:cinci|6:șase|7:șapte|8:opt|9:nouă;
+
+define Teens 1:0 [%0:zece|1:unsprezece|2:doisprezece|3:treisprezece|4:paisprezece|5:cincisprezece|6:șaisprezece|7:șaptesprezece|8:optsprezece|9:nouăsprezece];
+
+define Tens %0:0|2:douăzeci|3:treizeci|4:patruzeci|5:cincizeci|6:șaizeci|7:șaptezeci|8:optzeci|9:nouăzeci;
+
+define Hundreds %0:0|1:osută|2:douăsute|3:treisute|4:patrusute|5:cincisute|6:șasesute|7:șaptesute|8:optsute|9:nouăsute;
+
+define UpToThousand %0:zero .P. [[(Hundreds) Teens] | [((Hundreds) Tens) Units]];
+
+define DigitsToWords 
+UpToThousand @->;
+
+define GroupName [zero|unu|doi|trei|patru|cinci|șase|șapte|opt|nouă|zece|unsprezece|doisprezece|treisprezece|paisprezece|cincisprezece|șaisprezece|șaptesprezece|optsprezece|nouăsprezece|douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci|osută|douăsute|treisute|patrusute|cincisute|șasesute|șaptesute|optsute|nouăsute];
+
+define FixCase 
+mii:mie|milioane:milion|miliarde:miliard|trilioane:trilion -> || unu _ ,,
+mii:mii|milioane:milioane|miliarde:miliarde|trilioane:trilioane -> || doi|trei|patru _ ;
+
+define RemoveOne 
+unu -> o || .#. | GroupName _ mie,,
+unu -> un || .#. | GroupName _ milion,,
+unu -> un || .#.  | GroupName _ miliard,,
+unu -> un || .#. | GroupName _ trilion ;
+
+define AddSi 
+unu -> șiunu || [douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci] _ ,,
+doi -> șidoi || [douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci] _ ,,
+trei -> șitrei || [douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci] _ ,,
+patru -> șipatru || [douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci] _ ,,
+cinci -> șicinci || [douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci] _ ,,
+șase -> șișase || [douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci] _ ,,
+șapte -> șișapte || [douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci] _ ,,
+opt -> șiopt || [douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci] _ ,,
+nouă -> șinouă || [douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci] _ ;
+
+define FixGroupGender doi:două|șidoi:șidouă -> || _ [mii|milioane|miliarde|trilioane|demii|demilioane|demiliarde] ;
+
+define NeedsDe [douăzeci|treizeci|patruzeci|cincizeci|șaizeci|șaptezeci|optzeci|nouăzeci|șiunu|șidouă|șitrei|șipatru|șicinci|șișase|șișapte|șiopt|șinouă|osută|douăsute|treisute|patrusute|cincisute|șasesute|șaptesute|optsute|nouăsute];
+
+define AddDe 
+mii:demii|milioane:demilioane|miliarde:demiliarde -> || NeedsDe _ ;
+
+define ProcNumber Number .o.
+Insertzeros .o.
+InsertThousands .o.
+InsertMillions .o.
+InsertBillions .o.
+InsertTrillions .o.
+RemoveSkippedParts .o.
+DigitsToWords .o.
+FixCase .o.
+RemoveOne .o.
+AddSi .o.
+FixGroupGender .o.
+AddDe;
+
+regex ProcNumChar | ProcNumber;

@@ -1,0 +1,62 @@
+define Conjunction 
+si |
+sau |
+dar |
+iar |
+ori;
+
+define Preposition 
+in |
+la |
+pe |
+de |
+din |
+cu |
+sub |
+pentru;
+
+define Particle 
+nu |
+ba |
+doar |
+tot;
+
+define Relative 
+care |
+ce |
+cine |
+cand |
+cum |
+unde;
+
+define Personal 
+eu |
+tu |
+el |
+ea |
+noi |
+voi |
+ei |
+ele;
+
+define Possessive 
+meu |
+mea |
+mei |
+mele |
+tau |
+ta |
+tai |
+tale |
+sau;
+
+define FunctionWord Conjunction | Preposition | Particle | Relative | Personal | Possessive;
+
+regex 
+Conjunction -> conj || _ ,,
+Preposition -> prep || _ ,,
+Particle -> part || _ ,,
+Relative -> rel || _ ,,
+Personal -> pers || _ ,,
+Possessive -> pos || _ ,,
+\FunctionWord -> content || _ ;

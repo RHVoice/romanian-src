@@ -1,0 +1,46 @@
+source stress.foma
+
+define NormalizeCedilla [
+ş -> ș || _ ,,
+Ş -> Ș || _ ,,
+ţ -> ț || _ ,,
+Ţ -> Ț || _
+];
+
+define DropSoftCIOIULex [
+[k iu0] -> [ch u0] || _ ,,
+[k iu1] -> [ch u1] || _ ,,
+[k iu] -> [ch u] || _ ,,
+[k io0] -> [ch o0] || _ ,,
+[k io1] -> [ch o1] || _ ,,
+[k io] -> [ch o] || _
+];
+
+define MergeOAAfterCHLex [
+ch o0 a0 -> ch oa0 || _ ,,
+ch o0 a1 -> ch oa1 || _ ,,
+ch o1 a0 -> ch oa1 || _ ,,
+ch o1 a1 -> ch oa1 || _ ,,
+ch o0 a -> ch oa0 || _ ,,
+ch o1 a -> ch oa1 || _ ,,
+ch o a0 -> ch oa0 || _ ,,
+ch o a1 -> ch oa1 || _ ,,
+ch o a -> ch oa || _
+];
+read lexc g2p_exceptions.lexc
+define LexRaw;
+read lexc g2p_foreign_exceptions.lexc
+define LexForeignRaw;
+define LexCombinedRaw [LexRaw | LexForeignRaw];
+define NoShortIExceptionTag NoShortI;
+define DropNoShortIExceptionTag NoShortIExceptionTag @-> 0;
+define Lex [
+NormalizeCedilla .o.
+LexCombinedRaw .o.
+DropSoftCIOIULex .o.
+MergeOAAfterCHLex .o.
+procStress2 .o.
+ForceFinalShortIPatch .o.
+DropNoShortIExceptionTag
+];
+regex Lex;

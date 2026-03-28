@@ -9,17 +9,19 @@ h -> 0 || w _ ,,
 w -> u || _ ;
 
 define DropIInSoftCIOIU [
-io -> o || {c1} _ ,,
-iu -> u || {c1} _
+# Keep soft "cio/ciu" as chio/chiu in training build.
+io -> io || {c1} _ ,,
+iu -> iu || {c1} _
 ];
 
 define DropIuIoAfterCH [
-ch iu0 -> ch u0 || _ ,,
-ch iu1 -> ch u1 || _ ,,
-ch iu -> ch u || _ ,,
-ch io0 -> ch o0 || _ ,,
-ch io1 -> ch o1 || _ ,,
-ch io -> ch o || _
+# Keep "chio/chiu" unchanged (no io/iu drop after ch).
+ch iu0 -> ch iu0 || _ ,,
+ch iu1 -> ch iu1 || _ ,,
+ch iu -> ch iu || _ ,,
+ch io0 -> ch io0 || _ ,,
+ch io1 -> ch io1 || _ ,,
+ch io -> ch io || _
 ];
 
 define SplitUIA [

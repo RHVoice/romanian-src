@@ -72,9 +72,8 @@ uo:uo0
 
 # Short final i after a consonant is represented as internal phone "is".
 # Keep stressed final i intact (i1), by only rewriting i0 here.
-# Exception: words ending in soft "ci" should end in "ch", without trailing "is".
+# For this training build, keep final soft "ci" as "ch is".
 define ShortIFinalAfterConsonant [
 b | ch | d | dzh | f | g | h | j | k | l | m | n | p | r | s | sh | t | ts | v | z | zh
 ];
-define DropFinalSoftCI i0:0 @-> || ch _ .#. ;
-define ForceFinalShortIPatch [DropFinalSoftCI .o. i0:is @-> || ShortIFinalAfterConsonant _ .#.] ;
+define ForceFinalShortIPatch i0:is @-> || ShortIFinalAfterConsonant _ .#. ;
